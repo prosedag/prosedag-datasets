@@ -55,3 +55,5 @@ Python 3.10 or later and git are enough. Downloads stay in `.cache/`, which can 
 ## Licence
 
 The scripts are under the [MIT License](LICENSE). It does not cover `data/`: each set there keeps the licence of its source.
+
+The Rust RFC repository says that its change to MIT or Apache-2.0 is still in progress. The nine RFCs here all started in 2018 or later, after the licence files were added in 2017.

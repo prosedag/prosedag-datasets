@@ -1,0 +1,1049 @@
+# Subpart B—Open-End Credit
+
+## § 1026.5 General disclosure requirements.
+
+(a) Form of disclosures—(1) General. (i) The creditor shall make the disclosures required by this subpart clearly and conspicuously.
+
+(ii) The creditor shall make the disclosures required by this subpart in writing, in a form that the consumer may keep, except that:
+
+(A) The following disclosures need not be written: Disclosures under § 1026.6(b)(3) of charges that are imposed as part of an open-end (not home-secured) plan that are not required to be disclosed under § 1026.6(b)(2) and related disclosures of charges under § 1026.9(c)(2)(iii)(B); disclosures under § 1026.9(c)(2)(vi); disclosures under § 1026.9(d) when a finance charge is imposed at the time of the transaction; and disclosures under § 1026.56(b)(1)(i).
+
+(B) The following disclosures need not be in a retainable form: Disclosures that need not be written under paragraph (a)(1)(ii)(A) of this section; disclosures for credit and charge card applications and solicitations under § 1026.60; home-equity disclosures under § 1026.40(d); the alternative summary billing-rights statement under § 1026.9(a)(2); the credit and charge card renewal disclosures required under § 1026.9(e); and the payment requirements under § 1026.10(b), except as provided in § 1026.7(b)(13).
+
+(iii) The disclosures required by this subpart may be provided to the consumer in electronic form, subject to compliance with the consumer consent and other applicable provisions of the Electronic Signatures in Global and National Commerce Act (E-Sign Act) (15 U.S.C. 7001 et seq.). The disclosures required by §§ 1026.60, 1026.40, and 1026.16 may be provided to the consumer in electronic form without regard to the consumer consent or other provisions of the E-Sign Act in the circumstances set forth in those sections.
+
+(2) Terminology. (i) Terminology used in providing the disclosures required by this subpart shall be consistent.
+
+(ii) For home-equity plans subject to § 1026.40, the terms finance charge and annual percentage rate, when required to be disclosed with a corresponding amount or percentage rate, shall be more conspicuous than any other required disclosure. The terms need not be more conspicuous when used for periodic statement disclosures under § 1026.7(a)(4) and for advertisements under § 1026.16.
+
+(iii) If disclosures are required to be presented in a tabular format pursuant to paragraph (a)(3) of this section, the term penalty APR shall be used, as applicable. The term penalty APR need not be used in reference to the annual percentage rate that applies with the loss of a promotional rate, assuming the annual percentage rate that applies is not greater than the annual percentage rate that would have applied at the end of the promotional period; or if the annual percentage rate that applies with the loss of a promotional rate is a variable rate, the annual percentage rate is calculated using the same index and margin as would have been used to calculate the annual percentage rate that would have applied at the end of the promotional period. If credit insurance or debt cancellation or debt suspension coverage is required as part of the plan, the term required shall be used and the program shall be identified by its name. If an annual percentage rate is required to be presented in a tabular format pursuant to paragraph (a)(3)(i) or (a)(3)(iii) of this section, the term fixed, or a similar term, may not be used to describe such rate unless the creditor also specifies a time period that the rate will be fixed and the rate will not increase during that period, or if no such time period is provided, the rate will not increase while the plan is open.
+
+(3) Specific formats. (i) Certain disclosures for credit and charge card applications and solicitations must be provided in a tabular format in accordance with the requirements of § 1026.60(a)(2).
+
+(ii) Certain disclosures for home-equity plans must precede other disclosures and must be given in accordance with the requirements of § 1026.40(a).
+
+(iii) Certain account-opening disclosures must be provided in a tabular format in accordance with the requirements of § 1026.6(b)(1).
+
+(iv) Certain disclosures provided on periodic statements must be grouped together in accordance with the requirements of § 1026.7(b)(6) and (b)(13).
+
+(v) Certain disclosures provided on periodic statements must be given in accordance with the requirements of § 1026.7(b)(12).
+
+(vi) Certain disclosures accompanying checks that access a credit card account must be provided in a tabular format in accordance with the requirements of § 1026.9(b)(3).
+
+(vii) Certain disclosures provided in a change-in-terms notice must be provided in a tabular format in accordance with the requirements of § 1026.9(c)(2)(iv)(D).
+
+(viii) Certain disclosures provided when a rate is increased due to delinquency, default or as a penalty must be provided in a tabular format in accordance with the requirements of § 1026.9(g)(3)(ii).
+
+(b) Time of disclosures—(1) Account-opening disclosures—(i) General rule. The creditor shall furnish account-opening disclosures required by § 1026.6 before the first transaction is made under the plan.
+
+(ii) Charges imposed as part of an open-end (not home-secured) plan. Charges that are imposed as part of an open-end (not home-secured) plan and are not required to be disclosed under § 1026.6(b)(2) may be disclosed after account opening but before the consumer agrees to pay or becomes obligated to pay for the charge, provided they are disclosed at a time and in a manner that a consumer would be likely to notice them. This provision does not apply to charges imposed as part of a home-equity plan subject to the requirements of § 1026.40.
+
+(iii) Telephone purchases. Disclosures required by § 1026.6 may be provided as soon as reasonably practicable after the first transaction if:
+
+(A) The first transaction occurs when a consumer contacts a merchant by telephone to purchase goods and at the same time the consumer accepts an offer to finance the purchase by establishing an open-end plan with the merchant or third-party creditor;
+
+(B) The merchant or third-party creditor permits consumers to return any goods financed under the plan and provides consumers with a sufficient time to reject the plan and return the goods free of cost after the merchant or third-party creditor has provided the written disclosures required by § 1026.6; and
+
+(C) The consumer's right to reject the plan and return the goods is disclosed to the consumer as a part of the offer to finance the purchase.
+
+(iv) Membership fees—(A) General. In general, a creditor may not collect any fee before account-opening disclosures are provided. A creditor may collect, or obtain the consumer's agreement to pay, membership fees, including application fees excludable from the finance charge under § 1026.4(c)(1), before providing account-opening disclosures if, after receiving the disclosures, the consumer may reject the plan and have no obligation to pay these fees (including application fees) or any other fee or charge. A membership fee for purposes of this paragraph has the same meaning as a fee for the issuance or availability of credit described in § 1026.60(b)(2). If the consumer rejects the plan, the creditor must promptly refund the membership fee if it has been paid, or take other action necessary to ensure the consumer is not obligated to pay that fee or any other fee or charge.
+
+(B) Home-equity plans. Creditors offering home-equity plans subject to the requirements of § 1026.40 are not subject to the requirements of paragraph (b)(1)(iv)(A) of this section.
+
+(v) Application fees. A creditor may collect an application fee excludable from the finance charge under § 1026.4(c)(1) before providing account-opening disclosures. However, if a consumer rejects the plan after receiving account-opening disclosures, the consumer must have no obligation to pay such an application fee, or if the fee was paid, it must be refunded. See § 1026.5(b)(1)(iv)(A).
+
+(2) Periodic statements—(i) Statement required. The creditor shall mail or deliver a periodic statement as required by § 1026.7 for each billing cycle at the end of which an account has a debit or credit balance of more than $1 or on which a finance charge has been imposed. A periodic statement need not be sent for an account if the creditor deems it uncollectible, if delinquency collection proceedings have been instituted, if the creditor has charged off the account in accordance with loan-loss provisions and will not charge any additional fees or interest on the account, or if furnishing the statement would violate Federal law.
+
+(ii) Timing requirements—(A) Credit card accounts under an open-end (not home-secured) consumer credit plan. For credit card accounts under an open-end (not home-secured) consumer credit plan, a card issuer must adopt reasonable procedures designed to ensure that:
+
+(1) Periodic statements are mailed or delivered at least 21 days prior to the payment due date disclosed on the statement pursuant to § 1026.7(b)(11)(i)(A); and
+
+(2) The card issuer does not treat as late for any purpose a required minimum periodic payment received by the card issuer within 21 days after mailing or delivery of the periodic statement disclosing the due date for that payment.
+
+(B) Open-end consumer credit plans. For accounts under an open-end consumer credit plan, a creditor must adopt reasonable procedures designed to ensure that:
+
+(1) If a grace period applies to the account:
+
+(i) Periodic statements are mailed or delivered at least 21 days prior to the date on which the grace period expires; and
+
+(ii) The creditor does not impose finance charges as a result of the loss of the grace period if a payment that satisfies the terms of the grace period is received by the creditor within 21 days after mailing or delivery of the periodic statement.
+
+(2) Regardless of whether a grace period applies to the account:
+
+(i) Periodic statements are mailed or delivered at least 14 days prior to the date on which the required minimum periodic payment must be received in order to avoid being treated as late for any purpose; and
+
+(ii) The creditor does not treat as late for any purpose a required minimum periodic payment received by the creditor within 14 days after mailing or delivery of the periodic statement.
+
+(3) For purposes of paragraph (b)(2)(ii)(B) of this section, “grace period” means a period within which any credit extended may be repaid without incurring a finance charge due to a periodic interest rate.
+
+(3) Credit and charge card application and solicitation disclosures. The card issuer shall furnish the disclosures for credit and charge card applications and solicitations in accordance with the timing requirements of § 1026.60.
+
+(4) Home-equity plans. Disclosures for home-equity plans shall be made in accordance with the timing requirements of § 1026.40(b).
+
+(c) Basis of disclosures and use of estimates. Disclosures shall reflect the terms of the legal obligation between the parties. If any information necessary for accurate disclosure is unknown to the creditor, it shall make the disclosure based on the best information reasonably available and shall state clearly that the disclosure is an estimate.
+
+(d) Multiple creditors; multiple consumers. If the credit plan involves more than one creditor, only one set of disclosures shall be given, and the creditors shall agree among themselves which creditor must comply with the requirements that this part imposes on any or all of them. If there is more than one consumer, the disclosures may be made to any consumer who is primarily liable on the account. If the right of rescission under § 1026.15 is applicable, however, the disclosures required by §§ 1026.6 and 1026.15(b) shall be made to each consumer having the right to rescind.
+
+(e) Effect of subsequent events. If a disclosure becomes inaccurate because of an event that occurs after the creditor mails or delivers the disclosures, the resulting inaccuracy is not a violation of this part, although new disclosures may be required under § 1026.9(c).
+
+## § 1026.6 Account-opening disclosures.
+
+(a) Rules affecting home-equity plans. The requirements of this paragraph (a) apply only to home-equity plans subject to the requirements of § 1026.40. A creditor shall disclose the items in this section, to the extent applicable:
+
+(1) Finance charge. The circumstances under which a finance charge will be imposed and an explanation of how it will be determined, as follows:
+
+(i) A statement of when finance charges begin to accrue, including an explanation of whether or not any time period exists within which any credit extended may be repaid without incurring a finance charge. If such a time period is provided, a creditor may, at its option and without disclosure, impose no finance charge when payment is received after the time period's expiration.
+
+(ii) A disclosure of each periodic rate that may be used to compute the finance charge, the range of balances to which it is applicable, and the corresponding annual percentage rate. If a creditor offers a variable-rate plan, the creditor shall also disclose: The circumstances under which the rate(s) may increase; any limitations on the increase; and the effect(s) of an increase. When different periodic rates apply to different types of transactions, the types of transactions to which the periodic rates shall apply shall also be disclosed. A creditor is not required to adjust the range of balances disclosure to reflect the balance below which only a minimum charge applies.
+
+(iii) An explanation of the method used to determine the balance on which the finance charge may be computed.
+
+(iv) An explanation of how the amount of any finance charge will be determined, including a description of how any finance charge other than the periodic rate will be determined.
+
+(2) Other charges. The amount of any charge other than a finance charge that may be imposed as part of the plan, or an explanation of how the charge will be determined.
+
+(3) Home-equity plan information. The following disclosures described in § 1026.40(d), as applicable:
+
+(i) A statement of the conditions under which the creditor may take certain action, as described in § 1026.40(d)(4)(i), such as terminating the plan or changing the terms.
+
+(ii) The payment information described in § 1026.40(d)(5)(i) and (ii) for both the draw period and any repayment period.
+
+(iii) A statement that negative amortization may occur as described in § 1026.40(d)(9).
+
+(iv) A statement of any transaction requirements as described in § 1026.40(d)(10).
+
+(v) A statement regarding the tax implications as described in § 1026.40(d)(11).
+
+(vi) A statement that the annual percentage rate imposed under the plan does not include costs other than interest as described in § 1026.40(d)(6) and (d)(12)(ii).
+
+(vii) The variable-rate disclosures described in § 1026.40(d)(12)(viii), (d)(12)(x), (d)(12)(xi), and (d)(12)(xii), as well as the disclosure described in § 1026.40(d)(5)(iii), unless the disclosures provided with the application were in a form the consumer could keep and included a representative payment example for the category of payment option chosen by the consumer.
+
+(4) Security interests. The fact that the creditor has or will acquire a security interest in the property purchased under the plan, or in other property identified by item or type.
+
+(5) Statement of billing rights. A statement that outlines the consumer's rights and the creditor's responsibilities under §§ 1026.12(c) and 1026.13 and that is substantially similar to the statement found in Model Form G-3 or, at the creditor's option, G-3(A), in appendix G to this part.
+
+(b) Rules affecting open-end (not home-secured) plans. The requirements of paragraph (b) of this section apply to plans other than home-equity plans subject to the requirements of § 1026.40.
+
+(1) Form of disclosures; tabular format for open-end (not home-secured) plans. Creditors must provide the account-opening disclosures specified in paragraph (b)(2)(i) through (b)(2)(v) (except for (b)(2)(i)(D)(2)) and (b)(2)(vii) through (b)(2)(xiv) of this section in the form of a table with the headings, content, and format substantially similar to any of the applicable tables in G-17 in appendix G.
+
+(i) Highlighting. In the table, any annual percentage rate required to be disclosed pursuant to paragraph (b)(2)(i) of this section; any introductory rate permitted to be disclosed pursuant to paragraph (b)(2)(i)(B) or required to be disclosed under paragraph (b)(2)(i)(F) of this section, any rate that will apply after a premium initial rate expires permitted to be disclosed pursuant to paragraph (b)(2)(i)(C) or required to be disclosed pursuant to paragraph (b)(2)(i)(F), and any fee or percentage amounts or maximum limits on fee amounts disclosed pursuant to paragraphs (b)(2)(ii), (b)(2)(iv), (b)(2)(vii) through (b)(2)(xii) of this section must be disclosed in bold text. However, bold text shall not be used for: The amount of any periodic fee disclosed pursuant to paragraph (b)(2) of this section that is not an annualized amount; and other annual percentage rates or fee amounts disclosed in the table.
+
+(ii) Location. Only the information required or permitted by paragraphs (b)(2)(i) through (v) (except for (b)(2)(i)(D)(2)) and (b)(2)(vii) through (xiv) of this section shall be in the table. Disclosures required by paragraphs (b)(2)(i)(D)(2), (b)(2)(i)(D)(3), (b)(2)(vi), and (b)(2)(xv) of this section shall be placed directly below the table. Disclosures required by paragraphs (b)(3) through (5) of this section that are not otherwise required to be in the table and other information may be presented with the account agreement or account-opening disclosure statement, provided such information appears outside the required table.
+
+(iii) Fees that vary by state. Creditors that impose fees referred to in paragraphs (b)(2)(vii) through (b)(2)(xi) of this section that vary by state and that provide the disclosures required by paragraph (b) of this section in person at the time the open-end (not home-secured) plan is established in connection with financing the purchase of goods or services may, at the creditor's option, disclose in the account-opening table the specific fee applicable to the consumer's account, or the range of the fees, if the disclosure includes a statement that the amount of the fee varies by state and refers the consumer to the account agreement or other disclosure provided with the account-opening table where the amount of the fee applicable to the consumer's account is disclosed. A creditor may not list fees for multiple states in the account-opening summary table.
+
+(iv) Fees based on a percentage. If the amount of any fee required to be disclosed under this section is determined on the basis of a percentage of another amount, the percentage used and the identification of the amount against which the percentage is applied may be disclosed instead of the amount of the fee.
+
+(2) Required disclosures for account-opening table for open-end (not home-secured) plans. A creditor shall disclose the items in this section, to the extent applicable:
+
+(i) Annual percentage rate. Each periodic rate that may be used to compute the finance charge on an outstanding balance for purchases, a cash advance, or a balance transfer, expressed as an annual percentage rate (as determined by § 1026.14(b)). When more than one rate applies for a category of transactions, the range of balances to which each rate is applicable shall also be disclosed. The annual percentage rate for purchases disclosed pursuant to this paragraph shall be in at least 16-point type, except for the following: A penalty rate that may apply upon the occurrence of one or more specific events.
+
+(A) Variable-rate information. If a rate disclosed under paragraph (b)(2)(i) of this section is a variable rate, the creditor shall also disclose the fact that the rate may vary and how the rate is determined. In describing how the applicable rate will be determined, the creditor must identify the type of index or formula that is used in setting the rate. The value of the index and the amount of the margin that are used to calculate the variable rate shall not be disclosed in the table. A disclosure of any applicable limitations on rate increases or decreases shall not be included in the table.
+
+(B) Discounted initial rates. If the initial rate is an introductory rate, as that term is defined in § 1026.16(g)(2)(ii), the creditor must disclose the rate that would otherwise apply to the account pursuant to paragraph (b)(2)(i) of this section. Where the rate is not tied to an index or formula, the creditor must disclose the rate that will apply after the introductory rate expires. In a variable-rate account, the creditor must disclose a rate based on the applicable index or formula in accordance with the accuracy requirements of paragraph (b)(4)(ii)(G) of this section. Except as provided in paragraph (b)(2)(i)(F) of this section, the creditor is not required to, but may disclose in the table the introductory rate along with the rate that would otherwise apply to the account if the creditor also discloses the time period during which the introductory rate will remain in effect, and uses the term “introductory” or “intro” in immediate proximity to the introductory rate.
+
+(C) Premium initial rate. If the initial rate is temporary and is higher than the rate that will apply after the temporary rate expires, the creditor must disclose the premium initial rate pursuant to paragraph (b)(2)(i) of this section. Consistent with paragraph (b)(2)(i) of this section, the premium initial rate for purchases must be in at least 16-point type. Except as provided in paragraph (b)(2)(i)(F) of this section, the creditor is not required to, but may disclose in the table the rate that will apply after the premium initial rate expires if the creditor also discloses the time period during which the premium initial rate will remain in effect. If the creditor also discloses in the table the rate that will apply after the premium initial rate for purchases expires, that rate also must be in at least 16-point type.
+
+(D) Penalty rates—(1) In general. Except as provided in paragraph (b)(2)(i)(D)(2) and (b)(2)(i)(D)(3) of this section, if a rate may increase as a penalty for one or more events specified in the account agreement, such as a late payment or an extension of credit that exceeds the credit limit, the creditor must disclose pursuant to paragraph (b)(2)(i) of this section the increased rate that may apply, a brief description of the event or events that may result in the increased rate, and a brief description of how long the increased rate will remain in effect. If more than one penalty rate may apply, the creditor at its option may disclose the highest rate that could apply, instead of disclosing the specific rates or the range of rates that could apply.
+
+(2) Introductory rates. If the creditor discloses in the table an introductory rate, as that term is defined in § 1026.16(g)(2)(ii), creditors must briefly disclose directly beneath the table the circumstances under which the introductory rate may be revoked, and the rate that will apply after the introductory rate is revoked.
+
+(3) Employee preferential rates. If a creditor discloses in the table a preferential annual percentage rate for which only employees of the creditor, employees of a third party, or other individuals with similar affiliations with the creditor or third party, such as executive officers, directors, or principal shareholders are eligible, the creditor must briefly disclose directly beneath the table the circumstances under which such preferential rate may be revoked, and the rate that will apply after such preferential rate is revoked.
+
+(E) Point of sale where APRs vary by state or based on creditworthiness. Creditors imposing annual percentage rates that vary by state or based on the consumer's creditworthiness and providing the disclosures required by paragraph (b) of this section in person at the time the open-end (not home-secured) plan is established in connection with financing the purchase of goods or services may, at the creditor's option, disclose pursuant to paragraph (b)(2)(i) of this section in the account-opening table:
+
+(1) The specific annual percentage rate applicable to the consumer's account; or
+
+(2) The range of the annual percentage rates, if the disclosure includes a statement that the annual percentage rate varies by state or will be determined based on the consumer's creditworthiness and refers the consumer to the account agreement or other disclosure provided with the account-opening table where the annual percentage rate applicable to the consumer's account is disclosed. A creditor may not list annual percentage rates for multiple states in the account-opening table.
+
+(F) Credit card accounts under an open-end (not home-secured) consumer credit plan. Notwithstanding paragraphs (b)(2)(i)(B) and (b)(2)(i)(C) of this section, for credit card accounts under an open-end (not home-secured) plan, issuers must disclose in the table:
+
+(1) Any introductory rate as that term is defined in § 1026.16(g)(2)(ii) that would apply to the account, consistent with the requirements of paragraph (b)(2)(i)(B) of this section, and
+
+(2) Any rate that would apply upon the expiration of a premium initial rate, consistent with the requirements of paragraph (b)(2)(i)(C) of this section.
+
+(ii) Fees for issuance or availability. (A) Any annual or other periodic fee that may be imposed for the issuance or availability of an open-end plan, including any fee based on account activity or inactivity; how frequently it will be imposed; and the annualized amount of the fee.
+
+(B) Any non-periodic fee that relates to opening the plan. A creditor must disclose that the fee is a one-time fee.
+
+(iii) Fixed finance charge; minimum interest charge. Any fixed finance charge and a brief description of the charge. Any minimum interest charge if it exceeds $1.00 that could be imposed during a billing cycle, and a brief description of the charge. The $1.00 threshold amount shall be adjusted periodically by the Bureau to reflect changes in the Consumer Price Index. The Bureau shall calculate each year a price level adjusted minimum interest charge using the Consumer Price Index in effect on the June 1 of that year. When the cumulative change in the adjusted minimum value derived from applying the annual Consumer Price level to the current minimum interest charge threshold has risen by a whole dollar, the minimum interest charge will be increased by $1.00. The creditor may, at its option, disclose in the table minimum interest charges below this threshold.
+
+(iv) Transaction charges. Any transaction charge imposed by the creditor for use of the open-end plan for purchases.
+
+(v) Grace period. The date by which or the period within which any credit extended may be repaid without incurring a finance charge due to a periodic interest rate and any conditions on the availability of the grace period. If no grace period is provided, that fact must be disclosed. If the length of the grace period varies, the creditor may disclose the range of days, the minimum number of days, or the average number of the days in the grace period, if the disclosure is identified as a range, minimum, or average. In disclosing in the tabular format a grace period that applies to all features on the account, the phrase “How to Avoid Paying Interest” shall be used as the heading for the row describing the grace period. If a grace period is not offered on all features of the account, in disclosing this fact in the tabular format, the phrase “Paying Interest” shall be used as the heading for the row describing this fact.
+
+(vi) Balance computation method. The name of the balance computation method listed in § 1026.60(g) that is used to determine the balance on which the finance charge is computed for each feature, or an explanation of the method used if it is not listed, along with a statement that an explanation of the method(s) required by paragraph (b)(4)(i)(D) of this section is provided with the account-opening disclosures. In determining which balance computation method to disclose, the creditor shall assume that credit extended will not be repaid within any grace period, if any.
+
+(vii) Cash advance fee. Any fee imposed for an extension of credit in the form of cash or its equivalent.
+
+(viii) Late payment fee. Any fee imposed for a late payment.
+
+(ix) Over-the-limit fee. Any fee imposed for exceeding a credit limit.
+
+(x) Balance transfer fee. Any fee imposed to transfer an outstanding balance.
+
+(xi) Returned-payment fee. Any fee imposed by the creditor for a returned payment.
+
+(xii) Required insurance, debt cancellation or debt suspension coverage. (A) A fee for insurance described in § 1026.4(b)(7) or debt cancellation or suspension coverage described in § 1026.4(b)(10), if the insurance, or debt cancellation or suspension coverage is required as part of the plan; and
+
+(B) A cross reference to any additional information provided about the insurance or coverage, as applicable.
+
+(xiii) Available credit. If a creditor requires fees for the issuance or availability of credit described in paragraph (b)(2)(ii) of this section, or requires a security deposit for such credit, and the total amount of those required fees and/or security deposit that will be imposed and charged to the account when the account is opened is 15 percent or more of the minimum credit limit for the plan, a creditor must disclose the available credit remaining after these fees or security deposit are debited to the account. The determination whether the 15 percent threshold is met must be based on the minimum credit limit for the plan. However, the disclosure provided under this paragraph must be based on the actual initial credit limit provided on the account. In determining whether the 15 percent threshold test is met, the creditor must only consider fees for issuance or availability of credit, or a security deposit, that are required. If fees for issuance or availability are optional, these fees should not be considered in determining whether the disclosure must be given. Nonetheless, if the 15 percent threshold test is met, the creditor in providing the disclosure must disclose the amount of available credit calculated by excluding those optional fees, and the available credit including those optional fees. The creditor shall also disclose that the consumer has the right to reject the plan and not be obligated to pay those fees or any other fee or charges until the consumer has used the account or made a payment on the account after receiving a periodic statement. This paragraph does not apply with respect to fees or security deposits that are not debited to the account.
+
+(xiv) Web site reference. For issuers of credit cards that are not charge cards, a reference to the Web site established by the Bureau and a statement that consumers may obtain on the Web site information about shopping for and using credit cards. Until January 1, 2013, issuers may substitute for this reference a reference to the Web site established by the Board of Governors of the Federal Reserve System.
+
+(xv) Billing error rights reference. A statement that information about consumers' right to dispute transactions is included in the account-opening disclosures.
+
+(3) Disclosure of charges imposed as part of open-end (not home-secured) plans. A creditor shall disclose, to the extent applicable:
+
+(i) For charges imposed as part of an open-end (not home-secured) plan, the circumstances under which the charge may be imposed, including the amount of the charge or an explanation of how the charge is determined. For finance charges, a statement of when the charge begins to accrue and an explanation of whether or not any time period exists within which any credit that has been extended may be repaid without incurring the charge. If such a time period is provided, a creditor may, at its option and without disclosure, elect not to impose a finance charge when payment is received after the time period expires.
+
+(ii) Charges imposed as part of the plan are:
+
+(A) Finance charges identified under § 1026.4(a) and § 1026.4(b).
+
+(B) Charges resulting from the consumer's failure to use the plan as agreed, except amounts payable for collection activity after default, attorney's fees whether or not automatically imposed, and post-judgment interest rates permitted by law.
+
+(C) Taxes imposed on the credit transaction by a state or other governmental body, such as documentary stamp taxes on cash advances.
+
+(D) Charges for which the payment, or nonpayment, affect the consumer's access to the plan, the duration of the plan, the amount of credit extended, the period for which credit is extended, or the timing or method of billing or payment.
+
+(E) Charges imposed for terminating a plan.
+
+(F) Charges for voluntary credit insurance, debt cancellation or debt suspension.
+
+(iii) Charges that are not imposed as part of the plan include:
+
+(A) Charges imposed on a cardholder by an institution other than the card issuer for the use of the other institution's ATM in a shared or interchange system.
+
+(B) A charge for a package of services that includes an open-end credit feature, if the fee is required whether or not the open-end credit feature is included and the non-credit services are not merely incidental to the credit feature.
+
+(C) Charges under § 1026.4(e) disclosed as specified.
+
+(D) With regard to a covered separate credit feature and an asset feature on a prepaid account that are both accessible by a hybrid prepaid-credit card as defined in § 1026.61, any fee or charge imposed on the asset feature of the prepaid account to the extent that the amount of the fee or charge does not exceed comparable fees or charges imposed on prepaid accounts in the same prepaid account program that do not have a covered separate credit feature accessible by a hybrid prepaid-credit card.
+
+(E) With regard to a non-covered separate credit feature accessible by a prepaid card as defined in § 1026.61, any fee or charge imposed on the asset feature of the prepaid account.
+
+(4) Disclosure of rates for open-end (not home-secured) plans. A creditor shall disclose, to the extent applicable:
+
+(i) For each periodic rate that may be used to calculate interest:
+
+(A) Rates. The rate, expressed as a periodic rate and a corresponding annual percentage rate.
+
+(B) Range of balances. The range of balances to which the rate is applicable; however, a creditor is not required to adjust the range of balances disclosure to reflect the balance below which only a minimum charge applies.
+
+(C) Type of transaction. The type of transaction to which the rate applies, if different rates apply to different types of transactions.
+
+(D) Balance computation method. An explanation of the method used to determine the balance to which the rate is applied.
+
+(ii) Variable-rate accounts. For interest rate changes that are tied to increases in an index or formula (variable-rate accounts) specifically set forth in the account agreement:
+
+(A) The fact that the annual percentage rate may increase.
+
+(B) How the rate is determined, including the margin.
+
+(C) The circumstances under which the rate may increase.
+
+(D) The frequency with which the rate may increase.
+
+(E) Any limitation on the amount the rate may change.
+
+(F) The effect(s) of an increase.
+
+(G) Except as specified in paragraph (b)(4)(ii)(H) of this section, a rate is accurate if it is a rate as of a specified date and this rate was in effect within the last 30 days before the disclosures are provided.
+
+(H) Creditors imposing annual percentage rates that vary according to an index that is not under the creditor's control that provide the disclosures required by paragraph (b) of this section in person at the time the open-end (not home-secured) plan is established in connection with financing the purchase of goods or services may disclose in the table a rate, or range of rates to the extent permitted by § 1026.6(b)(2)(i)(E), that was in effect within the last 90 days before the disclosures are provided, along with a reference directing the consumer to the account agreement or other disclosure provided with the account-opening table where an annual percentage rate applicable to the consumer's account in effect within the last 30 days before the disclosures are provided is disclosed.
+
+(iii) Rate changes not due to index or formula. For interest rate changes that are specifically set forth in the account agreement and not tied to increases in an index or formula:
+
+(A) The initial rate (expressed as a periodic rate and a corresponding annual percentage rate) required under paragraph (b)(4)(i)(A) of this section.
+
+(B) How long the initial rate will remain in effect and the specific events that cause the initial rate to change.
+
+(C) The rate (expressed as a periodic rate and a corresponding annual percentage rate) that will apply when the initial rate is no longer in effect and any limitation on the time period the new rate will remain in effect.
+
+(D) The balances to which the new rate will apply.
+
+(E) The balances to which the current rate at the time of the change will apply.
+
+(5) Additional disclosures for open-end (not home-secured) plans. A creditor shall disclose, to the extent applicable:
+
+(i) Voluntary credit insurance, debt cancellation or debt suspension. The disclosures in § 1026.4(d)(1)(i) and (d)(1)(ii) and (d)(3)(i) through (d)(3)(iii) if the creditor offers optional credit insurance or debt cancellation or debt suspension coverage that is identified in § 1026.4(b)(7) or (b)(10).
+
+(ii) Security interests. The fact that the creditor has or will acquire a security interest in the property purchased under the plan, or in other property identified by item or type.
+
+(iii) Statement of billing rights. A statement that outlines the consumer's rights and the creditor's responsibilities under §§ 1026.12(c) and 1026.13 and that is substantially similar to the statement found in Model Form G-3(A) in appendix G to this part.
+
+## § 1026.7 Periodic statement.
+
+The creditor shall furnish the consumer with a periodic statement that discloses the following items, to the extent applicable:
+
+(a) Rules affecting home-equity plans. The requirements of paragraph (a) of this section apply only to home-equity plans subject to the requirements of § 1026.40. Alternatively, a creditor subject to this paragraph may, at its option, comply with any of the requirements of paragraph (b) of this section; however, any creditor that chooses not to provide a disclosure under paragraph (a)(7) of this section must comply with paragraph (b)(6) of this section.
+
+(1) Previous balance. The account balance outstanding at the beginning of the billing cycle.
+
+(2) Identification of transactions. An identification of each credit transaction in accordance with § 1026.8.
+
+(3) Credits. Any credit to the account during the billing cycle, including the amount and the date of crediting. The date need not be provided if a delay in accounting does not result in any finance or other charge.
+
+(4) Periodic rates. (i) Except as provided in paragraph (a)(4)(ii) of this section, each periodic rate that may be used to compute the finance charge, the range of balances to which it is applicable, and the corresponding annual percentage rate. If no finance charge is imposed when the outstanding balance is less than a certain amount, the creditor is not required to disclose that fact, or the balance below which no finance charge will be imposed. If different periodic rates apply to different types of transactions, the types of transactions to which the periodic rates apply shall also be disclosed. For variable-rate plans, the fact that the periodic rate(s) may vary.
+
+(ii) Exception. An annual percentage rate that differs from the rate that would otherwise apply and is offered only for a promotional period need not be disclosed except in periods in which the offered rate is actually applied.
+
+(5) Balance on which finance charge computed. The amount of the balance to which a periodic rate was applied and an explanation of how that balance was determined. When a balance is determined without first deducting all credits and payments made during the billing cycle, the fact and the amount of the credits and payments shall be disclosed.
+
+(6) Amount of finance charge and other charges. Creditors may comply with paragraphs (a)(6) of this section, or with paragraph (b)(6) of this section, at their option.
+
+(i) Finance charges. The amount of any finance charge debited or added to the account during the billing cycle, using the term finance charge. The components of the finance charge shall be individually itemized and identified to show the amount(s) due to the application of any periodic rates and the amounts(s) of any other type of finance charge. If there is more than one periodic rate, the amount of the finance charge attributable to each rate need not be separately itemized and identified.
+
+(ii) Other charges. The amounts, itemized and identified by type, of any charges other than finance charges debited to the account during the billing cycle.
+
+(7) Annual percentage rate. At a creditor's option, when a finance charge is imposed during the billing cycle, the annual percentage rate(s) determined under § 1026.14(c) using the term annual percentage rate.
+
+(8) Grace period. The date by which or the time period within which the new balance or any portion of the new balance must be paid to avoid additional finance charges. If such a time period is provided, a creditor may, at its option and without disclosure, impose no finance charge if payment is received after the time period's expiration.
+
+(9) Address for notice of billing errors. The address to be used for notice of billing errors. Alternatively, the address may be provided on the billing rights statement permitted by § 1026.9(a)(2).
+
+(10) Closing date of billing cycle; new balance. The closing date of the billing cycle and the account balance outstanding on that date.
+
+(b) Rules affecting open-end (not home-secured) plans. The requirements of paragraph (b) of this section apply only to plans other than home-equity plans subject to the requirements of § 1026.40.
+
+(1) Previous balance. The account balance outstanding at the beginning of the billing cycle.
+
+(2) Identification of transactions. An identification of each credit transaction in accordance with § 1026.8.
+
+(3) Credits. Any credit to the account during the billing cycle, including the amount and the date of crediting. The date need not be provided if a delay in crediting does not result in any finance or other charge.
+
+(4) Periodic rates. (i) Except as provided in paragraph (b)(4)(ii) of this section, each periodic rate that may be used to compute the interest charge expressed as an annual percentage rate and using the term Annual Percentage Rate, along with the range of balances to which it is applicable. If no interest charge is imposed when the outstanding balance is less than a certain amount, the creditor is not required to disclose that fact, or the balance below which no interest charge will be imposed. The types of transactions to which the periodic rates apply shall also be disclosed. For variable-rate plans, the fact that the annual percentage rate may vary.
+
+(ii) Exception. A promotional rate, as that term is defined in § 1026.16(g)(2)(i), is required to be disclosed only in periods in which the offered rate is actually applied.
+
+(5) Balance on which finance charge computed. The amount of the balance to which a periodic rate was applied and an explanation of how that balance was determined, using the term Balance Subject to Interest Rate. When a balance is determined without first deducting all credits and payments made during the billing cycle, the fact and the amount of the credits and payments shall be disclosed. As an alternative to providing an explanation of how the balance was determined, a creditor that uses a balance computation method identified in § 1026.60(g) may, at the creditor's option, identify the name of the balance computation method and provide a toll-free telephone number where consumers may obtain from the creditor more information about the balance computation method and how resulting interest charges were determined. If the method used is not identified in § 1026.60(g), the creditor shall provide a brief explanation of the method used.
+
+(6) Charges imposed. (i) The amounts of any charges imposed as part of a plan as stated in § 1026.6(b)(3), grouped together, in proximity to transactions identified under paragraph (b)(2) of this section, substantially similar to Sample G-18(A) in appendix G to this part.
+
+(ii) Interest. Finance charges attributable to periodic interest rates, using the term Interest Charge, must be grouped together under the heading Interest Charged, itemized and totaled by type of transaction, and a total of finance charges attributable to periodic interest rates, using the term Total Interest, must be disclosed for the statement period and calendar year to date, using a format substantially similar to Sample G-18(A) in appendix G to this part.
+
+(iii) Fees. Charges imposed as part of the plan other than charges attributable to periodic interest rates must be grouped together under the heading Fees, identified consistent with the feature or type, and itemized, and a total of charges, using the term Fees, must be disclosed for the statement period and calendar year to date, using a format substantially similar to Sample G-18(A) in appendix G to this part.
+
+(7) Change-in-terms and increased penalty rate summary for open-end (not home-secured) plans. Creditors that provide a change-in-terms notice required by § 1026.9(c), or a rate increase notice required by § 1026.9(g), on or with the periodic statement, must disclose the information in § 1026.9(c)(2)(iv)(A) and (c)(2)(iv)(B) (if applicable) or § 1026.9(g)(3)(i) on the periodic statement in accordance with the format requirements in § 1026.9(c)(2)(iv)(D), and § 1026.9(g)(3)(ii). See Forms G-18(F) and G-18(G) in appendix G to this part.
+
+(8) Grace period. The date by which or the time period within which the new balance or any portion of the new balance must be paid to avoid additional finance charges. If such a time period is provided, a creditor may, at its option and without disclosure, impose no finance charge if payment is received after the time period's expiration.
+
+(9) Address for notice of billing errors. The address to be used for notice of billing errors. Alternatively, the address may be provided on the billing rights statement permitted by § 1026.9(a)(2).
+
+(10) Closing date of billing cycle; new balance. The closing date of the billing cycle and the account balance outstanding on that date. The new balance must be disclosed in accordance with the format requirements of paragraph (b)(13) of this section.
+
+(11) Due date; late payment costs. (i) Except as provided in paragraph (b)(11)(ii) of this section and in accordance with the format requirements in paragraph (b)(13) of this section, for a credit card account under an open-end (not home-secured) consumer credit plan, a card issuer must provide on each periodic statement:
+
+(A) The due date for a payment. The due date disclosed pursuant to this paragraph shall be the same day of the month for each billing cycle.
+
+(B) The amount of any late payment fee and any increased periodic rate(s) (expressed as an annual percentage rate(s)) that may be imposed on the account as a result of a late payment. If a range of late payment fees may be assessed, the card issuer may state the range of fees, or the highest fee and an indication that the fee imposed could be lower. If the rate may be increased for more than one feature or balance, the card issuer may state the range of rates or the highest rate that could apply and at the issuer's option an indication that the rate imposed could be lower.
+
+(ii) Exception. The requirements of paragraph (b)(11)(i) of this section do not apply to the following:
+
+(A) Periodic statements provided solely for charge card accounts, other than covered separate credit features that are charge card accounts accessible by hybrid prepaid-credit cards as defined in § 1026.61; and
+
+(B) Periodic statements provided for a charged-off account where payment of the entire account balance is due immediately.
+
+(12) Repayment disclosures—(i) In general. Except as provided in paragraphs (b)(12)(ii) and (b)(12)(v) of this section, for a credit card account under an open-end (not home-secured) consumer credit plan, a card issuer must provide the following disclosures on each periodic statement:
+
+(A) The following statement with a bold heading: “Minimum Payment Warning: If you make only the minimum payment each period, you will pay more in interest and it will take you longer to pay off your balance;”
+
+(B) The minimum payment repayment estimate, as described in appendix M1 to this part. If the minimum payment repayment estimate is less than 2 years, the card issuer must disclose the estimate in months. Otherwise, the estimate must be disclosed in years and rounded to the nearest whole year;
+
+(C) The minimum payment total cost estimate, as described in appendix M1 to this part. The minimum payment total cost estimate must be rounded either to the nearest whole dollar or to the nearest cent, at the card issuer's option;
+
+(D) A statement that the minimum payment repayment estimate and the minimum payment total cost estimate are based on the current outstanding balance shown on the periodic statement. A statement that the minimum payment repayment estimate and the minimum payment total cost estimate are based on the assumption that only minimum payments are made and no other amounts are added to the balance;
+
+(E) A toll-free telephone number where the consumer may obtain from the card issuer information about credit counseling services consistent with paragraph (b)(12)(iv) of this section; and
+
+(F)(1) Except as provided in paragraph (b)(12)(i)(F)(2) of this section, the following disclosures:
+
+(i) The estimated monthly payment for repayment in 36 months, as described in appendix M1 to this part. The estimated monthly payment for repayment in 36 months must be rounded either to the nearest whole dollar or to the nearest cent, at the card issuer's option;
+
+(ii) A statement that the card issuer estimates that the consumer will repay the outstanding balance shown on the periodic statement in 3 years if the consumer pays the estimated monthly payment each month for 3 years;
+
+(iii) The total cost estimate for repayment in 36 months, as described in appendix M1 to this part. The total cost estimate for repayment in 36 months must be rounded either to the nearest whole dollar or to the nearest cent, at the card issuer's option; and
+
+(iv) The savings estimate for repayment in 36 months, as described in appendix M1 to this part. The savings estimate for repayment in 36 months must be rounded either to the nearest whole dollar or to the nearest cent, at the card issuer's option.
+
+(2) The requirements of paragraph (b)(12)(i)(F)(1) of this section do not apply to a periodic statement in any of the following circumstances:
+
+(i) The minimum payment repayment estimate that is disclosed on the periodic statement pursuant to paragraph (b)(12)(i)(B) of this section after rounding is three years or less;
+
+(ii) The estimated monthly payment for repayment in 36 months, as described in appendix M1 to this part, after rounding as set forth in paragraph (b)(12)(i)(F)(1)(i) of this section that is calculated for a particular billing cycle is less than the minimum payment required for the plan for that billing cycle; and
+
+(iii) A billing cycle where an account has both a balance in a revolving feature where the required minimum payments for this feature will not amortize that balance in a fixed amount of time specified in the account agreement and a balance in a fixed repayment feature where the required minimum payment for this fixed repayment feature will amortize that balance in a fixed amount of time specified in the account agreement which is less than 36 months.
+
+(ii) Negative or no amortization. If negative or no amortization occurs when calculating the minimum payment repayment estimate as described in appendix M1 of this part, a card issuer must provide the following disclosures on the periodic statement instead of the disclosures set forth in paragraph (b)(12)(i) of this section:
+
+(A) The following statement: “Minimum Payment Warning: Even if you make no more charges using this card, if you make only the minimum payment each month we estimate you will never pay off the balance shown on this statement because your payment will be less than the interest charged each month”;
+
+(B) The following statement: “If you make more than the minimum payment each period, you will pay less in interest and pay off your balance sooner”;
+
+(C) The estimated monthly payment for repayment in 36 months, as described in appendix M1 to this part. The estimated monthly payment for repayment in 36 months must be rounded either to the nearest whole dollar or to the nearest cent, at the issuer's option;
+
+(D) A statement that the card issuer estimates that the consumer will repay the outstanding balance shown on the periodic statement in 3 years if the consumer pays the estimated monthly payment each month for 3 years; and
+
+(E) A toll-free telephone number where the consumer may obtain from the card issuer information about credit counseling services consistent with paragraph (b)(12)(iv) of this section.
+
+(iii) Format requirements. A card issuer must provide the disclosures required by paragraph (b)(12)(i) or (b)(12)(ii) of this section in accordance with the format requirements of paragraph (b)(13) of this section, and in a format substantially similar to Samples G-18(C)(1), G-18(C)(2) and G-18(C)(3) in appendix G to this part, as applicable.
+
+(iv) Provision of information about credit counseling services—(A) Required information. To the extent available from the United States Trustee or a bankruptcy administrator, a card issuer must provide through the toll-free telephone number disclosed pursuant to paragraphs (b)(12)(i) or (b)(12)(ii) of this section the name, street address, telephone number, and Web site address for at least three organizations that have been approved by the United States Trustee or a bankruptcy administrator pursuant to 11 U.S.C. 111(a)(1) to provide credit counseling services in, at the card issuer's option, either the state in which the billing address for the account is located or the state specified by the consumer.
+
+(B) Updating required information. At least annually, a card issuer must update the information provided pursuant to paragraph (b)(12)(iv)(A) of this section for consistency with the information available from the United States Trustee or a bankruptcy administrator.
+
+(v) Exemptions. Paragraph (b)(12) of this section does not apply to:
+
+(A) Charge card accounts that require payment of outstanding balances in full at the end of each billing cycle;
+
+(B) A billing cycle immediately following two consecutive billing cycles in which the consumer paid the entire balance in full, had a zero outstanding balance or had a credit balance; and
+
+(C) A billing cycle where paying the minimum payment due for that billing cycle will pay the entire outstanding balance on the account for that billing cycle.
+
+(13) Format requirements. The due date required by paragraph (b)(11) of this section shall be disclosed on the front of the first page of the periodic statement. The amount of the late payment fee and the annual percentage rate(s) required by paragraph (b)(11) of this section shall be stated in close proximity to the due date. The ending balance required by paragraph (b)(10) of this section and the disclosures required by paragraph (b)(12) of this section shall be disclosed closely proximate to the minimum payment due. The due date, late payment fee and annual percentage rate, ending balance, minimum payment due, and disclosures required by paragraph (b)(12) of this section shall be grouped together. Sample G-18(D) in appendix G to this part sets forth an example of how these terms may be grouped.
+
+(14) Deferred interest or similar transactions. For accounts with an outstanding balance subject to a deferred interest or similar program, the date by which that outstanding balance must be paid in full in order to avoid the obligation to pay finance charges on such balance must be disclosed on the front of any page of each periodic statement issued during the deferred interest period beginning with the first periodic statement issued during the deferred interest period that reflects the deferred interest or similar transaction. The disclosure provided pursuant to this paragraph must be substantially similar to Sample G-18(H) in appendix G to this part.
+
+## § 1026.8 Identifying transactions on periodic statements.
+
+The creditor shall identify credit transactions on or with the first periodic statement that reflects the transaction by furnishing the following information, as applicable:
+
+(a) Sale credit. (1) Except as provided in paragraph (a)(2) of this section, for each credit transaction involving the sale of property or services, the creditor must disclose the amount and date of the transaction, and either:
+
+(i) A brief identification of the property or services purchased, for creditors and sellers that are the same or related; or
+
+(ii) The seller's name; and the city and state or foreign country where the transaction took place. The creditor may omit the address or provide any suitable designation that helps the consumer to identify the transaction when the transaction took place at a location that is not fixed; took place in the consumer's home; or was a mail, Internet, or telephone order.
+
+(2) Creditors need not comply with paragraph (a)(1) of this section if an actual copy of the receipt or other credit document is provided with the first periodic statement reflecting the transaction, and the amount of the transaction and either the date of the transaction to the consumer's account or the date of debiting the transaction are disclosed on the copy or on the periodic statement.
+
+(b) Nonsale credit. For each credit transaction not involving the sale of property or services, the creditor must disclose a brief identification of the transaction; the amount of the transaction; and at least one of the following dates: The date of the transaction, the date the transaction was debited to the consumer's account, or, if the consumer signed the credit document, the date appearing on the document. If an actual copy of the receipt or other credit document is provided and that copy shows the amount and at least one of the specified dates, the brief identification may be omitted.
+
+(c) Alternative creditor procedures; consumer inquiries for clarification or documentation. The following procedures apply to creditors that treat an inquiry for clarification or documentation as a notice of a billing error, including correcting the account in accordance with § 1026.13(e):
+
+(1) Failure to disclose the information required by paragraphs (a) and (b) of this section is not a failure to comply with the regulation, provided that the creditor also maintains procedures reasonably designed to obtain and provide the information. This applies to transactions that take place outside a state, as defined in § 1026.2(a)(26), whether or not the creditor maintains procedures reasonably adapted to obtain the required information.
+
+(2) As an alternative to the brief identification for sale or nonsale credit, the creditor may disclose a number or symbol that also appears on the receipt or other credit document given to the consumer, if the number or symbol reasonably identifies that transaction with that creditor.
+
+## § 1026.9 Subsequent disclosure requirements.
+
+(a) Furnishing statement of billing rights—(1) Annual statement. The creditor shall mail or deliver the billing rights statement required by § 1026.6(a)(5) and (b)(5)(iii) at least once per calendar year, at intervals of not less than 6 months nor more than 18 months, either to all consumers or to each consumer entitled to receive a periodic statement under § 1026.5(b)(2) for any one billing cycle.
+
+(2) Alternative summary statement. As an alternative to paragraph (a)(1) of this section, the creditor may mail or deliver, on or with each periodic statement, a statement substantially similar to Model Form G-4 or Model Form G-4(A) in appendix G to this part, as applicable. Creditors offering home-equity plans subject to the requirements of § 1026.40 may use either Model Form, at their option.
+
+(b) Disclosures for supplemental credit access devices and additional features. (1) If a creditor, within 30 days after mailing or delivering the account-opening disclosures under § 1026.6(a)(1) or (b)(3)(ii)(A), as applicable, adds a credit feature to the consumer's account or mails or delivers to the consumer a credit access device, including but not limited to checks that access a credit card account, for which the finance charge terms are the same as those previously disclosed, no additional disclosures are necessary. Except as provided in paragraph (b)(3) of this section, after 30 days, if the creditor adds a credit feature or furnishes a credit access device (other than as a renewal, resupply, or the original issuance of a credit card) on the same finance charge terms, the creditor shall disclose, before the consumer uses the feature or device for the first time, that it is for use in obtaining credit under the terms previously disclosed.
+
+(2) Except as provided in paragraph (b)(3) of this section, whenever a credit feature is added or a credit access device is mailed or delivered to the consumer, and the finance charge terms for the feature or device differ from disclosures previously given, the disclosures required by § 1026.6(a)(1) or (b)(3)(ii)(A), as applicable, that are applicable to the added feature or device shall be given before the consumer uses the feature or device for the first time.
+
+(3) Checks that access a credit card account. (i) Disclosures. For open-end plans not subject to the requirements of § 1026.40, if checks that can be used to access a credit card account are provided more than 30 days after account-opening disclosures under § 1026.6(b) are mailed or delivered, or are provided within 30 days of the account-opening disclosures and the finance charge terms for the checks differ from the finance charge terms previously disclosed, the creditor shall disclose on the front of the page containing the checks the following terms in the form of a table with the headings, content, and form substantially similar to Sample G-19 in appendix G to this part:
+
+(A) If a promotional rate, as that term is defined in § 1026.16(g)(2)(i) applies to the checks:
+
+(1) The promotional rate and the time period during which the promotional rate will remain in effect;
+
+(2) The type of rate that will apply (such as whether the purchase or cash advance rate applies) after the promotional rate expires, and the annual percentage rate that will apply after the promotional rate expires. For a variable-rate account, a creditor must disclose an annual percentage rate based on the applicable index or formula in accordance with the accuracy requirements set forth in paragraph (b)(3)(ii) of this section; and
+
+(3) The date, if any, by which the consumer must use the checks in order to qualify for the promotional rate. If the creditor will honor checks used after such date but will apply an annual percentage rate other than the promotional rate, the creditor must disclose this fact and the type of annual percentage rate that will apply if the consumer uses the checks after such date.
+
+(B) If no promotional rate applies to the checks:
+
+(1) The type of rate that will apply to the checks and the applicable annual percentage rate. For a variable-rate account, a creditor must disclose an annual percentage rate based on the applicable index or formula in accordance with the accuracy requirements set forth in paragraph (b)(3)(ii) of this section.
+
+(2) [Reserved]
+
+(C) Any transaction fees applicable to the checks disclosed under § 1026.6(b)(2)(iv); and
+
+(D) Whether or not a grace period is given within which any credit extended by use of the checks may be repaid without incurring a finance charge due to a periodic interest rate. When disclosing whether there is a grace period, the phrase “How to Avoid Paying Interest on Check Transactions” shall be used as the row heading when a grace period applies to credit extended by the use of the checks. When disclosing the fact that no grace period exists for credit extended by use of the checks, the phrase “Paying Interest” shall be used as the row heading.
+
+(ii) Accuracy. The disclosures in paragraph (b)(3)(i) of this section must be accurate as of the time the disclosures are mailed or delivered. A variable annual percentage rate is accurate if it was in effect within 60 days of when the disclosures are mailed or delivered.
+
+(iii) Variable rates. If any annual percentage rate required to be disclosed pursuant to paragraph (b)(3)(i) of this section is a variable rate, the card issuer shall also disclose the fact that the rate may vary and how the rate is determined. In describing how the applicable rate will be determined, the card issuer must identify the type of index or formula that is used in setting the rate. The value of the index and the amount of the margin that are used to calculate the variable rate shall not be disclosed in the table. A disclosure of any applicable limitations on rate increases shall not be included in the table.
+
+(c) Change in terms—(1) Rules affecting home-equity plans—(i) Written notice required. For home-equity plans subject to the requirements of § 1026.40, whenever any term required to be disclosed under § 1026.6(a) is changed or the required minimum periodic payment is increased, the creditor shall mail or deliver written notice of the change to each consumer who may be affected. The notice shall be mailed or delivered at least 15 days prior to the effective date of the change. The 15-day timing requirement does not apply if the change has been agreed to by the consumer; the notice shall be given, however, before the effective date of the change.
+
+(ii) Notice not required. For home-equity plans subject to the requirements of § 1026.40, a creditor is not required to provide notice under this section when the change involves a reduction of any component of a finance or other charge (except that on or after October 1, 2022, this provision on when the change involves a reduction of any component of a finance or other charge does not apply to any change in the margin when a LIBOR index is replaced, as permitted by § 1026.40(f)(3)(ii)(A) or (B)) or when the change results from an agreement involving a court proceeding.
+
+(iii) Notice to restrict credit. For home-equity plans subject to the requirements of § 1026.40, if the creditor prohibits additional extensions of credit or reduces the credit limit pursuant to § 1026.40(f)(3)(i) or (f)(3)(vi), the creditor shall mail or deliver written notice of the action to each consumer who will be affected. The notice must be provided not later than three business days after the action is taken and shall contain specific reasons for the action. If the creditor requires the consumer to request reinstatement of credit privileges, the notice also shall state that fact.
+
+(2) Rules affecting open-end (not home-secured) plans—(i) Changes where written advance notice is required—(A) General. For plans other than home-equity plans subject to the requirements of § 1026.40, except as provided in paragraphs (c)(2)(i)(B), (c)(2)(iii) and (c)(2)(v) of this section, when a significant change in account terms as described in paragraph (c)(2)(ii) of this section is made, a creditor must provide a written notice of the change at least 45 days prior to the effective date of the change to each consumer who may be affected. The 45-day timing requirement does not apply if the consumer has agreed to a particular change as described in paragraph (c)(2)(i)(B) of this section; for such changes, notice must be given in accordance with the timing requirements of paragraph (c)(2)(i)(B) of this section. Increases in the rate applicable to a consumer's account due to delinquency, default or as a penalty described in paragraph (g) of this section that are not due to a change in the contractual terms of the consumer's account must be disclosed pursuant to paragraph (g) of this section instead of paragraph (c)(2) of this section.
+
+(B) Changes agreed to by the consumer. A notice of change in terms is required, but it may be mailed or delivered as late as the effective date of the change if the consumer agrees to the particular change. This paragraph (c)(2)(i)(B) applies only when a consumer substitutes collateral or when the creditor can advance additional credit only if a change relatively unique to that consumer is made, such as the consumer's providing additional security or paying an increased minimum payment amount. The following are not considered agreements between the consumer and the creditor for purposes of this paragraph (c)(2)(i)(B): The consumer's general acceptance of the creditor's contract reservation of the right to change terms; the consumer's use of the account (which might imply acceptance of its terms under state law); the consumer's acceptance of a unilateral term change that is not particular to that consumer, but rather is of general applicability to consumers with that type of account; and the consumer's request to reopen a closed account or to upgrade an existing account to another account offered by the creditor with different credit or other features.
+
+(ii) Significant changes in account terms. For purposes of this section, a “significant change in account terms” means a change to a term required to be disclosed under § 1026.6(b)(1) and (b)(2), an increase in the required minimum periodic payment, a change to a term required to be disclosed under § 1026.6(b)(4), or the acquisition of a security interest.
+
+(iii) Charges not covered by § 1026.6(b)(1) and (b)(2). Except as provided in paragraph (c)(2)(vi) of this section, if a creditor increases any component of a charge, or introduces a new charge, required to be disclosed under § 1026.6(b)(3) that is not a significant change in account terms as described in paragraph (c)(2)(ii) of this section, a creditor must either, at its option:
+
+(A) Comply with the requirements of paragraph (c)(2)(i) of this section; or
+
+(B) Provide notice of the amount of the charge before the consumer agrees to or becomes obligated to pay the charge, at a time and in a manner that a consumer would be likely to notice the disclosure of the charge. The notice may be provided orally or in writing.
+
+(iv) Disclosure requirements—(A) Significant changes in account terms. If a creditor makes a significant change in account terms as described in paragraph (c)(2)(ii) of this section, the notice provided pursuant to paragraph (c)(2)(i) of this section must provide the following information:
+
+(1) A summary of the changes made to terms required by § 1026.6(b)(1) and (b)(2) or § 1026.6(b)(4), a description of any increase in the required minimum periodic payment, and a description of any security interest being acquired by the creditor;
+
+(2) A statement that changes are being made to the account;
+
+(3) For accounts other than credit card accounts under an open-end (not home-secured) consumer credit plan subject to § 1026.9(c)(2)(iv)(B), a statement indicating the consumer has the right to opt out of these changes, if applicable, and a reference to additional information describing the opt-out right provided in the notice, if applicable;
+
+(4) The date the changes will become effective;
+
+(5) If applicable, a statement that the consumer may find additional information about the summarized changes, and other changes to the account, in the notice;
+
+(6) If the creditor is changing a rate on the account, other than a penalty rate, a statement that if a penalty rate currently applies to the consumer's account, the new rate described in the notice will not apply to the consumer's account until the consumer's account balances are no longer subject to the penalty rate;
+
+(7) If the change in terms being disclosed is an increase in an annual percentage rate, the balances to which the increased rate will be applied. If applicable, a statement identifying the balances to which the current rate will continue to apply as of the effective date of the change in terms; and
+
+(8) If the change in terms being disclosed is an increase in an annual percentage rate for a credit card account under an open-end (not home-secured) consumer credit plan, a statement of no more than four principal reasons for the rate increase, listed in their order of importance.
+
+(B) Right to reject for credit card accounts under an open-end (not home-secured) consumer credit plan. In addition to the disclosures in paragraph (c)(2)(iv)(A) of this section, if a card issuer makes a significant change in account terms on a credit card account under an open-end (not home-secured) consumer credit plan, the creditor must generally provide the following information on the notice provided pursuant to paragraph (c)(2)(i) of this section. This information is not required to be provided in the case of an increase in the required minimum periodic payment, an increase in a fee as a result of a reevaluation of a determination made under § 1026.52(b)(1)(i) or an adjustment to the safe harbors in § 1026.52(b)(1)(ii) to reflect changes in the Consumer Price Index, a change in an annual percentage rate applicable to a consumer's account, an increase in a fee previously reduced consistent with 50 U.S.C. app. 527 or a similar Federal or state statute or regulation if the amount of the increased fee does not exceed the amount of that fee prior to the reduction, or when the change results from the creditor not receiving the consumer's required minimum periodic payment within 60 days after the due date for that payment:
+
+(1) A statement that the consumer has the right to reject the change or changes prior to the effective date of the changes, unless the consumer fails to make a required minimum periodic payment within 60 days after the due date for that payment;
+
+(2) Instructions for rejecting the change or changes, and a toll-free telephone number that the consumer may use to notify the creditor of the rejection; and
+
+(3) If applicable, a statement that if the consumer rejects the change or changes, the consumer's ability to use the account for further advances will be terminated or suspended.
+
+(C) Changes resulting from failure to make minimum periodic payment within 60 days from due date for credit card accounts under an open-end (not home-secured) consumer credit plan. For a credit card account under an open-end (not home-secured) consumer credit plan:
+
+(1) If the significant change required to be disclosed pursuant to paragraph (c)(2)(i) of this section is an increase in an annual percentage rate or a fee or charge required to be disclosed under § 1026.6(b)(2)(ii), (b)(2)(iii), or (b)(2)(xii) based on the consumer's failure to make a minimum periodic payment within 60 days from the due date for that payment, the notice provided pursuant to paragraph (c)(2)(i) of this section must state that the increase will cease to apply to transactions that occurred prior to or within 14 days of provision of the notice, if the creditor receives six consecutive required minimum periodic payments on or before the payment due date, beginning with the first payment due following the effective date of the increase.
+
+(2) If the significant change required to be disclosed pursuant to paragraph (c)(2)(i) of this section is an increase in a fee or charge required to be disclosed under § 1026.6(b)(2)(ii), (b)(2)(iii), or (b)(2)(xii) based on the consumer's failure to make a minimum periodic payment within 60 days from the due date for that payment, the notice provided pursuant to paragraph (c)(2)(i) of this section must also state the reason for the increase.
+
+(D) Format requirements—(1) Tabular format. The summary of changes described in paragraph (c)(2)(iv)(A)(1) of this section must be in a tabular format (except for a summary of any increase in the required minimum periodic payment, a summary of a term required to be disclosed under § 1026.6(b)(4) that is not required to be disclosed under § 1026.6(b)(1) and (b)(2), or a description of any security interest being acquired by the creditor), with headings and format substantially similar to any of the account-opening tables found in G-17 in appendix G to this part. The table must disclose the changed term and information relevant to the change, if that relevant information is required by § 1026.6(b)(1) and (b)(2). The new terms shall be described in the same level of detail as required when disclosing the terms under § 1026.6(b)(2).
+
+(2) Notice included with periodic statement. If a notice required by paragraph (c)(2)(i) of this section is included on or with a periodic statement, the information described in paragraph (c)(2)(iv)(A)(1) of this section must be disclosed on the front of any page of the statement. The summary of changes described in paragraph (c)(2)(iv)(A)(1) of this section must immediately follow the information described in paragraph (c)(2)(iv)(A)(2) through (c)(2)(iv)(A)(7) and, if applicable, paragraphs (c)(2)(iv)(A)(8), (c)(2)(iv)(B), and (c)(2)(iv)(C) of this section, and be substantially similar to the format shown in Sample G-20 or G-21 in appendix G to this part.
+
+(3) Notice provided separately from periodic statement. If a notice required by paragraph (c)(2)(i) of this section is not included on or with a periodic statement, the information described in paragraph (c)(2)(iv)(A)(1) of this section must, at the creditor's option, be disclosed on the front of the first page of the notice or segregated on a separate page from other information given with the notice. The summary of changes required to be in a table pursuant to paragraph (c)(2)(iv)(A)(1) of this section may be on more than one page, and may use both the front and reverse sides, so long as the table begins on the front of the first page of the notice and there is a reference on the first page indicating that the table continues on the following page. The summary of changes described in paragraph (c)(2)(iv)(A)(1) of this section must immediately follow the information described in paragraph (c)(2)(iv)(A)(2) through (c)(2)(iv)(A)(7) and, if applicable, paragraphs (c)(2)(iv)(A)(8), (c)(2)(iv)(B), and (c)(2)(iv)(C), of this section, substantially similar to the format shown in Sample G-20 or G-21 in appendix G to this part.
+
+(v) Notice not required. For open-end plans (other than home equity plans subject to the requirements of § 1026.40) a creditor is not required to provide notice under this section:
+
+(A) When the change involves charges for documentary evidence; a reduction of any component of a finance or other charge (except that on or after October 1, 2022, this provision on when the change involves a reduction of any component of a finance or other charge does not apply to any change in the margin when a LIBOR index is replaced, as permitted by § 1026.55(b)(7)(i) or (ii)); suspension of future credit privileges (except as provided in paragraph (c)(2)(vi) of this section) or termination of an account or plan; when the change results from an agreement involving a court proceeding; when the change is an extension of the grace period; or if the change is applicable only to checks that access a credit card account and the changed terms are disclosed on or with the checks in accordance with paragraph (b)(3) of this section;
+
+(B) When the change is an increase in an annual percentage rate or fee upon the expiration of a specified period of time, provided that:
+
+(1) Prior to commencement of that period, the creditor disclosed in writing to the consumer, in a clear and conspicuous manner, the length of the period and the annual percentage rate or fee that would apply after expiration of the period;
+
+(2) The disclosure of the length of the period and the annual percentage rate or fee that would apply after expiration of the period are set forth in close proximity and in equal prominence to the first listing of the disclosure of the rate or fee that applies during the specified period of time; and
+
+(3) The annual percentage rate or fee that applies after that period does not exceed the rate or fee disclosed pursuant to paragraph (c)(2)(v)(B)(1) of this paragraph or, if the rate disclosed pursuant to paragraph (c)(2)(v)(B)(1) of this section was a variable rate, the rate following any such increase is a variable rate determined by the same formula (index and margin) that was used to calculate the variable rate disclosed pursuant to paragraph (c)(2)(v)(B)(1);
+
+(C) When the change is an increase in a variable annual percentage rate in accordance with a credit card or other account agreement that provides for changes in the rate according to operation of an index that is not under the control of the creditor and is available to the general public; or
+
+(D) When the change is an increase in an annual percentage rate, a fee or charge required to be disclosed under § 1026.6(b)(2)(ii), (b)(2)(iii), (b)(2)(viii), (b)(2)(ix), (b)(2)(ix) or (b)(2)(xii), or the required minimum periodic payment due to the completion of a workout or temporary hardship arrangement by the consumer or the consumer's failure to comply with the terms of such an arrangement, provided that:
+
+(1) The annual percentage rate or fee or charge applicable to a category of transactions or the required minimum periodic payment following any such increase does not exceed the rate or fee or charge or required minimum periodic payment that applied to that category of transactions prior to commencement of the arrangement or, if the rate that applied to a category of transactions prior to the commencement of the workout or temporary hardship arrangement was a variable rate, the rate following any such increase is a variable rate determined by the same formula (index and margin) that applied to the category of transactions prior to commencement of the workout or temporary hardship arrangement; and
+
+(2) The creditor has provided the consumer, prior to the commencement of such arrangement, with a clear and conspicuous disclosure of the terms of the arrangement (including any increases due to such completion or failure). This disclosure must generally be provided in writing. However, a creditor may provide the disclosure of the terms of the arrangement orally by telephone, provided that the creditor mails or delivers a written disclosure of the terms of the arrangement to the consumer as soon as reasonably practicable after the oral disclosure is provided.
+
+(vi) Reduction of the credit limit. For open-end plans that are not subject to the requirements of § 1026.40, if a creditor decreases the credit limit on an account, advance notice of the decrease must be provided before an over-the-limit fee or a penalty rate can be imposed solely as a result of the consumer exceeding the newly decreased credit limit. Notice shall be provided in writing or orally at least 45 days prior to imposing the over-the-limit fee or penalty rate and shall state that the credit limit on the account has been or will be decreased.
+
+(d) Finance charge imposed at time of transaction. (1) Any person, other than the card issuer, who imposes a finance charge at the time of honoring a consumer's credit card, shall disclose the amount of that finance charge prior to its imposition.
+
+(2) The card issuer, other than the person honoring the consumer's credit card, shall have no responsibility for the disclosure required by paragraph (d)(1) of this section, and shall not consider any such charge for the purposes of §§ 1026.60, 1026.6 and 1026.7.
+
+(e) Disclosures upon renewal of credit or charge card—(1) Notice prior to renewal. A card issuer that imposes any annual or other periodic fee to renew a credit or charge card account of the type subject to § 1026.60, including any fee based on account activity or inactivity or any card issuer that has changed or amended any term of a cardholder's account required to be disclosed under § 1026.6(b)(1) and (b)(2) that has not previously been disclosed to the consumer, shall mail or deliver written notice of the renewal to the cardholder. If the card issuer imposes any annual or other periodic fee for renewal, the notice shall be provided at least 30 days or one billing cycle, whichever is less, before the mailing or the delivery of the periodic statement on which any renewal fee is initially charged to the account. If the card issuer has changed or amended any term required to be disclosed under § 1026.6(b)(1) and (b)(2) and such changed or amended term has not previously been disclosed to the consumer, the notice shall be provided at least 30 days prior to the scheduled renewal date of the consumer's credit or charge card. The notice shall contain the following information:
+
+(i) The disclosures contained in § 1026.60(b)(1) through (b)(7) that would apply if the account were renewed; and
+
+(ii) How and when the cardholder may terminate credit availability under the account to avoid paying the renewal fee, if applicable.
+
+(2) Notification on periodic statements. The disclosures required by this paragraph may be made on or with a periodic statement. If any of the disclosures are provided on the back of a periodic statement, the card issuer shall include a reference to those disclosures on the front of the statement.
+
+(f) Change in credit card account insurance provider—(1) Notice prior to change. If a credit card issuer plans to change the provider of insurance for repayment of all or part of the outstanding balance of an open-end credit card account of the type subject to § 1026.60, the card issuer shall mail or deliver to the cardholder written notice of the change not less than 30 days before the change in provider occurs. The notice shall also include the following items, to the extent applicable:
+
+(i) Any increase in the rate that will result from the change;
+
+(ii) Any substantial decrease in coverage that will result from the change; and
+
+(iii) A statement that the cardholder may discontinue the insurance.
+
+(2) Notice when change in provider occurs. If a change described in paragraph (f)(1) of this section occurs, the card issuer shall provide the cardholder with a written notice no later than 30 days after the change, including the following items, to the extent applicable:
+
+(i) The name and address of the new insurance provider;
+
+(ii) A copy of the new policy or group certificate containing the basic terms of the insurance, including the rate to be charged; and
+
+(iii) A statement that the cardholder may discontinue the insurance.
+
+(3) Substantial decrease in coverage. For purposes of this paragraph, a substantial decrease in coverage is a decrease in a significant term of coverage that might reasonably be expected to affect the cardholder's decision to continue the insurance. Significant terms of coverage include, for example, the following:
+
+(i) Type of coverage provided;
+
+(ii) Age at which coverage terminates or becomes more restrictive;
+
+(iii) Maximum insurable loan balance, maximum periodic benefit payment, maximum number of payments, or other term affecting the dollar amount of coverage or benefits provided;
+
+(iv) Eligibility requirements and number and identity of persons covered;
+
+(v) Definition of a key term of coverage such as disability;
+
+(vi) Exclusions from or limitations on coverage; and
+
+(vii) Waiting periods and whether coverage is retroactive.
+
+(4) Combined notification. The notices required by paragraph (f)(1) and (2) of this section may be combined provided the timing requirement of paragraph (f)(1) of this section is met. The notices may be provided on or with a periodic statement.
+
+(g) Increase in rates due to delinquency or default or as a penalty—(1) Increases subject to this section. For plans other than home-equity plans subject to the requirements of § 1026.40, except as provided in paragraph (g)(4) of this section, a creditor must provide a written notice to each consumer who may be affected when:
+
+(i) A rate is increased due to the consumer's delinquency or default; or
+
+(ii) A rate is increased as a penalty for one or more events specified in the account agreement, such as making a late payment or obtaining an extension of credit that exceeds the credit limit.
+
+(2) Timing of written notice. Whenever any notice is required to be given pursuant to paragraph (g)(1) of this section, the creditor shall provide written notice of the increase in rates at least 45 days prior to the effective date of the increase. The notice must be provided after the occurrence of the events described in paragraphs (g)(1)(i) and (g)(1)(ii) of this section that trigger the imposition of the rate increase.
+
+(3)(i) Disclosure requirements for rate increases—(A) General. If a creditor is increasing the rate due to delinquency or default or as a penalty, the creditor must provide the following information on the notice sent pursuant to paragraph (g)(1) of this section:
+
+(1) A statement that the delinquency or default rate or penalty rate, as applicable, has been triggered;
+
+(2) The date on which the delinquency or default rate or penalty rate will apply;
+
+(3) The circumstances under which the delinquency or default rate or penalty rate, as applicable, will cease to apply to the consumer's account, or that the delinquency or default rate or penalty rate will remain in effect for a potentially indefinite time period;
+
+(4) A statement indicating to which balances the delinquency or default rate or penalty rate will be applied;
+
+(5) If applicable, a description of any balances to which the current rate will continue to apply as of the effective date of the rate increase, unless a consumer fails to make a minimum periodic payment within 60 days from the due date for that payment; and
+
+(6) For a credit card account under an open-end (not home-secured) consumer credit plan, a statement of no more than four principal reasons for the rate increase, listed in their order of importance.
+
+(B) Rate increases resulting from failure to make minimum periodic payment within 60 days from due date. For a credit card account under an open-end (not home-secured) consumer credit plan, if the rate increase required to be disclosed pursuant to paragraph (g)(1) of this section is an increase pursuant to § 1026.55(b)(4) based on the consumer's failure to make a minimum periodic payment within 60 days from the due date for that payment, the notice provided pursuant to paragraph (g)(1) of this section must also state that the increase will cease to apply to transactions that occurred prior to or within 14 days of provision of the notice, if the creditor receives six consecutive required minimum periodic payments on or before the payment due date, beginning with the first payment due following the effective date of the increase.
+
+(ii) Format requirements. (A) If a notice required by paragraph (g)(1) of this section is included on or with a periodic statement, the information described in paragraph (g)(3)(i) of this section must be in the form of a table and provided on the front of any page of the periodic statement, above the notice described in paragraph (c)(2)(iv) of this section if that notice is provided on the same statement.
+
+(B) If a notice required by paragraph (g)(1) of this section is not included on or with a periodic statement, the information described in paragraph (g)(3)(i) of this section must be disclosed on the front of the first page of the notice. Only information related to the increase in the rate to a penalty rate may be included with the notice, except that this notice may be combined with a notice described in paragraph (c)(2)(iv) or (g)(4) of this section.
+
+(4) Exception for decrease in credit limit. A creditor is not required to provide a notice pursuant to paragraph (g)(1) of this section prior to increasing the rate for obtaining an extension of credit that exceeds the credit limit, provided that:
+
+(i) The creditor provides at least 45 days in advance of imposing the penalty rate a notice, in writing, that includes:
+
+(A) A statement that the credit limit on the account has been or will be decreased.
+
+(B) A statement indicating the date on which the penalty rate will apply, if the outstanding balance exceeds the credit limit as of that date;
+
+(C) A statement that the penalty rate will not be imposed on the date specified in paragraph (g)(4)(i)(B) of this section, if the outstanding balance does not exceed the credit limit as of that date;
+
+(D) The circumstances under which the penalty rate, if applied, will cease to apply to the account, or that the penalty rate, if applied, will remain in effect for a potentially indefinite time period;
+
+(E) A statement indicating to which balances the penalty rate may be applied; and
+
+(F) If applicable, a description of any balances to which the current rate will continue to apply as of the effective date of the rate increase, unless the consumer fails to make a minimum periodic payment within 60 days from the due date for that payment; and
+
+(ii) The creditor does not increase the rate applicable to the consumer's account to the penalty rate if the outstanding balance does not exceed the credit limit on the date set forth in the notice and described in paragraph (g)(4)(i)(B) of this section.
+
+(iii)(A) If a notice provided pursuant to paragraph (g)(4)(i) of this section is included on or with a periodic statement, the information described in paragraph (g)(4)(i) of this section must be in the form of a table and provided on the front of any page of the periodic statement; or
+
+(B) If a notice required by paragraph (g)(4)(i) of this section is not included on or with a periodic statement, the information described in paragraph (g)(4)(i) of this section must be disclosed on the front of the first page of the notice. Only information related to the reduction in credit limit may be included with the notice, except that this notice may be combined with a notice described in paragraph (c)(2)(iv) or (g)(1) of this section.
+
+(h) Consumer rejection of certain significant changes in terms—(1) Right to reject. If paragraph (c)(2)(iv)(B) of this section requires disclosure of the consumer's right to reject a significant change to an account term, the consumer may reject that change by notifying the creditor of the rejection before the effective date of the change.
+
+(2) Effect of rejection. If a creditor is notified of a rejection of a significant change to an account term as provided in paragraph (h)(1) of this section, the creditor must not:
+
+(i) Apply the change to the account;
+
+(ii) Impose a fee or charge or treat the account as in default solely as a result of the rejection; or
+
+(iii) Require repayment of the balance on the account using a method that is less beneficial to the consumer than one of the methods listed in § 1026.55(c)(2).
+
+(3) Exception. Section 1026.9(h) does not apply when the creditor has not received the consumer's required minimum periodic payment within 60 days after the due date for that payment.
+
+## § 1026.10 Payments.
+
+(a) General rule. A creditor shall credit a payment to the consumer's account as of the date of receipt, except when a delay in crediting does not result in a finance or other charge or except as provided in paragraph (b) of this section.
+
+(b) Specific requirements for payments—(1) General rule. A creditor may specify reasonable requirements for payments that enable most consumers to make conforming payments.
+
+(2) Examples of reasonable requirements for payments. Reasonable requirements for making payment may include:
+
+(i) Requiring that payments be accompanied by the account number or payment stub;
+
+(ii) Setting reasonable cut-off times for payments to be received by mail, by electronic means, by telephone, and in person (except as provided in paragraph (b)(3) of this section), provided that such cut-off times shall be no earlier than 5 p.m. on the payment due date at the location specified by the creditor for the receipt of such payments;
+
+(iii) Specifying that only checks or money orders should be sent by mail;
+
+(iv) Specifying that payment is to be made in U.S. dollars; or
+
+(v) Specifying one particular address for receiving payments, such as a post office box.
+
+(3) In-person payments on credit card accounts—(i) General. Notwithstanding § 1026.10(b), payments on a credit card account under an open-end (not home-secured) consumer credit plan made in person at a branch or office of a card issuer that is a financial institution prior to the close of business of that branch or office shall be considered received on the date on which the consumer makes the payment. A card issuer that is a financial institution shall not impose a cut-off time earlier than the close of business for any such payments made in person at any branch or office of the card issuer at which such payments are accepted. Notwithstanding § 1026.10(b)(2)(ii), a card issuer may impose a cut-off time earlier than 5 p.m. for such payments, if the close of business of the branch or office is earlier than 5 p.m.
+
+(ii) Financial institution. For purposes of paragraph (b)(3) of this section, “financial institution” shall mean a bank, savings association, or credit union.
+
+(4) Nonconforming payments—(i) In general. Except as provided in paragraph (b)(4)(ii) of this section, if a creditor specifies, on or with the periodic statement, requirements for the consumer to follow in making payments as permitted under this § 1026.10, but accepts a payment that does not conform to the requirements, the creditor shall credit the payment within five days of receipt.
+
+(ii) Payment methods promoted by creditor. If a creditor promotes a method for making payments, such payments shall be considered conforming payments in accordance with this paragraph (b) and shall be credited to the consumer's account as of the date of receipt, except when a delay in crediting does not result in a finance or other charge.
+
+(c) Adjustment of account. If a creditor fails to credit a payment, as required by paragraphs (a) or (b) of this section, in time to avoid the imposition of finance or other charges, the creditor shall adjust the consumer's account so that the charges imposed are credited to the consumer's account during the next billing cycle.
+
+(d) Crediting of payments when creditor does not receive or accept payments on due date—(1) General. Except as provided in paragraph (d)(2) of this section, if a creditor does not receive or accept payments by mail on the due date for payments, the creditor may generally not treat a payment received the next business day as late for any purpose. For purposes of this paragraph (d), the “next business day” means the next day on which the creditor accepts or receives payments by mail.
+
+(2) Payments accepted or received other than by mail. If a creditor accepts or receives payments made on the due date by a method other than mail, such as electronic or telephone payments, the creditor is not required to treat a payment made by that method on the next business day as timely, even if it does not accept mailed payments on the due date.
+
+(e) Limitations on fees related to method of payment. For credit card accounts under an open-end (not home-secured) consumer credit plan, a creditor may not impose a separate fee to allow consumers to make a payment by any method, such as mail, electronic, or telephone payments, unless such payment method involves an expedited service by a customer service representative of the creditor. For purposes of paragraph (e) of this section, the term “creditor” includes a third party that collects, receives, or processes payments on behalf of a creditor.
+
+(f) Changes by card issuer. If a card issuer makes a material change in the address for receiving payments or procedures for handling payments, and such change causes a material delay in the crediting of a payment to the consumer's account during the 60-day period following the date on which such change took effect, the card issuer may not impose any late fee or finance charge for a late payment on the credit card account during the 60-day period following the date on which the change took effect.
+
+## § 1026.11 Treatment of credit balances; account termination.
+
+(a) Credit balances. When a credit balance in excess of $1 is created on a credit account (through transmittal of funds to a creditor in excess of the total balance due on an account, through rebates of unearned finance charges or insurance premiums, or through amounts otherwise owed to or held for the benefit of the consumer), the creditor shall:
+
+(1) Credit the amount of the credit balance to the consumer's account;
+
+(2) Refund any part of the remaining credit balance within seven business days from receipt of a written request from the consumer;
+
+(3) Make a good faith effort to refund to the consumer by cash, check, or money order, or credit to a deposit account of the consumer, any part of the credit balance remaining in the account for more than six months. No further action is required if the consumer's current location is not known to the creditor and cannot be traced through the consumer's last known address or telephone number.
+
+(b) Account termination. (1) A creditor shall not terminate an account prior to its expiration date solely because the consumer does not incur a finance charge.
+
+(2) Nothing in paragraph (b)(1) of this section prohibits a creditor from terminating an account that is inactive for three or more consecutive months. An account is inactive for purposes of this paragraph if no credit has been extended (such as by purchase, cash advance or balance transfer) and if the account has no outstanding balance.
+
+(c) Timely settlement of estate debts—(1) General rule. (i) Reasonable policies and procedures required. For credit card accounts under an open-end (not home-secured) consumer credit plan, card issuers must adopt reasonable written policies and procedures designed to ensure that an administrator of an estate of a deceased accountholder can determine the amount of and pay any balance on the account in a timely manner.
+
+(ii) Application to joint accounts. Paragraph (c) of this section does not apply to the account of a deceased consumer if a joint accountholder remains on the account.
+
+(2) Timely statement of balance—(i) Requirement. Upon request by the administrator of an estate, a card issuer must provide the administrator with the amount of the balance on a deceased consumer's account in a timely manner.
+
+(ii) Safe harbor. For purposes of paragraph (c)(2)(i) of this section, providing the amount of the balance on the account within 30 days of receiving the request is deemed to be timely.
+
+(3) Limitations after receipt of request from administrator—(i) Limitation on fees and increases in annual percentage rates. After receiving a request from the administrator of an estate for the amount of the balance on a deceased consumer's account, a card issuer must not impose any fees on the account (such as a late fee, annual fee, or over-the-limit fee) or increase any annual percentage rate, except as provided by § 1026.55(b)(2).
+
+(ii) Limitation on trailing or residual interest. A card issuer must waive or rebate any additional finance charge due to a periodic interest rate if payment in full of the balance disclosed pursuant to paragraph (c)(2) of this section is received within 30 days after disclosure.
+
+## § 1026.12 Special credit card provisions.
+
+(a) Issuance of credit cards. Regardless of the purpose for which a credit card is to be used, including business, commercial, or agricultural use, no credit card shall be issued to any person except:
+
+(1) In response to an oral or written request or application for the card; or
+
+(2) As a renewal of, or substitute for, an accepted credit card.
+
+(b) Liability of cardholder for unauthorized use—(1)(i) Definition of unauthorized use. For purposes of this section, the term “unauthorized use” means the use of a credit card by a person, other than the cardholder, who does not have actual, implied, or apparent authority for such use, and from which the cardholder receives no benefit.
+
+(ii) Limitation on amount. The liability of a cardholder for unauthorized use of a credit card shall not exceed the lesser of $50 or the amount of money, property, labor, or services obtained by the unauthorized use before notification to the card issuer under paragraph (b)(3) of this section.
+
+(2) Conditions of liability. A cardholder shall be liable for unauthorized use of a credit card only if:
+
+(i) The credit card is an accepted credit card;
+
+(ii) The card issuer has provided adequate notice of the cardholder's maximum potential liability and of means by which the card issuer may be notified of loss or theft of the card. The notice shall state that the cardholder's liability shall not exceed $50 (or any lesser amount) and that the cardholder may give oral or written notification, and shall describe a means of notification (for example, a telephone number, an address, or both); and
+
+(iii) The card issuer has provided a means to identify the cardholder on the account or the authorized user of the card.
+
+(3) Notification to card issuer. Notification to a card issuer is given when steps have been taken as may be reasonably required in the ordinary course of business to provide the card issuer with the pertinent information about the loss, theft, or possible unauthorized use of a credit card, regardless of whether any particular officer, employee, or agent of the card issuer does, in fact, receive the information. Notification may be given, at the option of the person giving it, in person, by telephone, or in writing. Notification in writing is considered given at the time of receipt or, whether or not received, at the expiration of the time ordinarily required for transmission, whichever is earlier.
+
+(4) Effect of other applicable law or agreement. If state law or an agreement between a cardholder and the card issuer imposes lesser liability than that provided in this paragraph, the lesser liability shall govern.
+
+(5) Business use of credit cards. If 10 or more credit cards are issued by one card issuer for use by the employees of an organization, this section does not prohibit the card issuer and the organization from agreeing to liability for unauthorized use without regard to this section. However, liability for unauthorized use may be imposed on an employee of the organization, by either the card issuer or the organization, only in accordance with this section.
+
+(c) Right of cardholder to assert claims or defenses against card issuer—(1) General rule. When a person who honors a credit card fails to resolve satisfactorily a dispute as to property or services purchased with the credit card in a consumer credit transaction, the cardholder may assert against the card issuer all claims (other than tort claims) and defenses arising out of the transaction and relating to the failure to resolve the dispute. The cardholder may withhold payment up to the amount of credit outstanding for the property or services that gave rise to the dispute and any finance or other charges imposed on that amount.
+
+(2) Adverse credit reports prohibited. If, in accordance with paragraph (c)(1) of this section, the cardholder withholds payment of the amount of credit outstanding for the disputed transaction, the card issuer shall not report that amount as delinquent until the dispute is settled or judgment is rendered.
+
+(3) Limitations—(i) General. The rights stated in paragraphs (c)(1) and (c)(2) of this section apply only if:
+
+(A) The cardholder has made a good faith attempt to resolve the dispute with the person honoring the credit card; and
+
+(B) The amount of credit extended to obtain the property or services that result in the assertion of the claim or defense by the cardholder exceeds $50, and the disputed transaction occurred in the same state as the cardholder's current designated address or, if not within the same state, within 100 miles from that address.
+
+(ii) Exclusion. The limitations stated in paragraph (c)(3)(i)(B) of this section shall not apply when the person honoring the credit card:
+
+(A) Is the same person as the card issuer;
+
+(B) Is controlled by the card issuer directly or indirectly;
+
+(C) Is under the direct or indirect control of a third person that also directly or indirectly controls the card issuer;
+
+(D) Controls the card issuer directly or indirectly;
+
+(E) Is a franchised dealer in the card issuer's products or services; or
+
+(F) Has obtained the order for the disputed transaction through a mail solicitation made or participated in by the card issuer.
+
+(d) Offsets by card issuer prohibited—(1) General rule. A card issuer may not take any action, either before or after termination of credit card privileges, to offset a cardholder's indebtedness arising from a consumer credit transaction under the relevant credit card plan against funds of the cardholder held on deposit with the card issuer.
+
+(2) Rights of the card issuer. This paragraph (d) does not alter or affect the right of a card issuer acting under state or Federal law to do any of the following with regard to funds of a cardholder held on deposit with the card issuer if the same procedure is constitutionally available to creditors generally: Obtain or enforce a consensual security interest in the funds; attach or otherwise levy upon the funds; or obtain or enforce a court order relating to the funds.
+
+(3) Periodic deductions. (i) This paragraph (d) does not prohibit a plan, if authorized in writing by the cardholder, under which the card issuer may periodically deduct all or part of the cardholder's credit card debt from a deposit account held with the card issuer (subject to the limitations in § 1026.13(d)(1)).
+
+(ii) With respect to a covered separate credit feature accessible by a hybrid prepaid-credit card as defined in § 1026.61, for purposes of this paragraph (d)(3), “periodically” means no more frequently than once per calendar month, such as on a monthly due date disclosed on the applicable periodic statement in accordance with the requirements of § 1026.7(b)(11)(i)(A) or on an earlier date in each calendar month in accordance with a written authorization signed by the consumer.
+
+(e) Prompt notification of returns and crediting of refunds. (1) When a creditor other than the card issuer accepts the return of property or forgives a debt for services that is to be reflected as a credit to the consumer's credit card account, that creditor shall, within 7 business days from accepting the return or forgiving the debt, transmit a credit statement to the card issuer through the card issuer's normal channels for credit statements.
+
+(2) The card issuer shall, within 3 business days from receipt of a credit statement, credit the consumer's account with the amount of the refund.
+
+(3) If a creditor other than a card issuer routinely gives cash refunds to consumers paying in cash, the creditor shall also give credit or cash refunds to consumers using credit cards, unless it discloses at the time the transaction is consummated that credit or cash refunds for returns are not given. This section does not require refunds for returns nor does it prohibit refunds in kind.
+
+(f) Discounts; tie-in arrangements. No card issuer may, by contract or otherwise:
+
+(1) Prohibit any person who honors a credit card from offering a discount to a consumer to induce the consumer to pay by cash, check, or similar means rather than by use of a credit card or its underlying account for the purchase of property or services; or
+
+(2) Require any person who honors the card issuer's credit card to open or maintain any account or obtain any other service not essential to the operation of the credit card plan from the card issuer or any other person, as a condition of participation in a credit card plan. If maintenance of an account for clearing purposes is determined to be essential to the operation of the credit card plan, it may be required only if no service charges or minimum balance requirements are imposed.
+
+(g) Relation to Electronic Fund Transfer Act and Regulation E. For guidance on whether Regulation Z (12 CFR part 1026) or Regulation E (12 CFR part 1005) applies in instances involving both credit and electronic fund transfer aspects, refer to Regulation E, 12 CFR 1005.12(a) regarding issuance and liability for unauthorized use. On matters other than issuance and liability, this section applies to the credit aspects of combined credit/electronic fund transfer transactions, as applicable.
+
+## § 1026.13 Billing error resolution.
+
+(a) Definition of billing error. For purposes of this section, the term billing error means:
+
+(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.
+
+(2) A reflection on or with a periodic statement of an extension of credit that is not identified in accordance with the requirements of §§ 1026.7(a)(2) or (b)(2), as applicable, and 1026.8.
+
+(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.
+
+(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.
+
+(5) A reflection on a periodic statement of a computational or similar error of an accounting nature that is made by the creditor.
+
+(6) A reflection on a periodic statement of an extension of credit for which the consumer requests additional clarification, including documentary evidence.
+
+(7) The creditor's failure to mail or deliver a periodic statement to the consumer's last known address if that address was received by the creditor, in writing, at least 20 days before the end of the billing cycle for which the statement was required.
+
+(b) Billing error notice. A billing error notice is a written notice from a consumer that:
+
+(1) Is received by a creditor at the address disclosed under § 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;
+
+(2) Enables the creditor to identify the consumer's name and account number; and
+
+(3) To the extent possible, indicates the consumer's belief and the reasons for the belief that a billing error exists, and the type, date, and amount of the error.
+
+(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and
+
+(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.
+
+(d) Rules pending resolution. Until a billing error is resolved under paragraph (e) or (f) of this section, the following rules apply:
+
+(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.
+
+(2) Adverse credit reports prohibited. The creditor or its agent shall not (directly or indirectly) make or threaten to make an adverse report to any person about the consumer's credit standing, or report that an amount or account is delinquent, because the consumer failed to pay the disputed amount or related finance or other charges.
+
+(3) Acceleration of debt and restriction of account prohibited. A creditor shall not accelerate any part of the consumer's indebtedness or restrict or close a consumer's account solely because the consumer has exercised in good faith rights provided by this section. A creditor may be subject to the forfeiture penalty under 15 U.S.C. 1666(e) for failure to comply with any of the requirements of this section.
+
+(4) Permitted creditor actions. A creditor is not prohibited from taking action to collect any undisputed portion of the item or bill; from deducting any disputed amount and related finance or other charges from the consumer's credit limit on the account; or from reflecting a disputed amount and related finance or other charges on a periodic statement, provided that the creditor indicates on or with the periodic statement that payment of any disputed amount and related finance or other charges is not required pending the creditor's compliance with this section.
+
+(e) Procedures if billing error occurred as asserted. If a creditor determines that a billing error occurred as asserted, it shall within the time limits in paragraph (c)(2) of this section:
+
+(1) Correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable; and
+
+(2) Mail or deliver a correction notice to the consumer.
+
+(f) Procedures if different billing error or no billing error occurred. If, after conducting a reasonable investigation, a creditor determines that no billing error occurred or that a different billing error occurred from that asserted, the creditor shall within the time limits in paragraph (c)(2) of this section:
+
+(1) Mail or deliver to the consumer an explanation that sets forth the reasons for the creditor's belief that the billing error alleged by the consumer is incorrect in whole or in part;
+
+(2) Furnish copies of documentary evidence of the consumer's indebtedness, if the consumer so requests; and
+
+(3) If a different billing error occurred, correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable.
+
+(g) Creditor's rights and duties after resolution. If a creditor, after complying with all of the requirements of this section, determines that a consumer owes all or part of the disputed amount and related finance or other charges, the creditor:
+
+(1) Shall promptly notify the consumer in writing of the time when payment is due and the portion of the disputed amount and related finance or other charges that the consumer still owes;
+
+(2) Shall allow any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable, during which the consumer can pay the amount due under paragraph (g)(1) of this section without incurring additional finance or other charges;
+
+(3) May report an account or amount as delinquent because the amount due under paragraph (g)(1) of this section remains unpaid after the creditor has allowed any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable or 10 days (whichever is longer) during which the consumer can pay the amount; but
+
+(4) May not report that an amount or account is delinquent because the amount due under paragraph (g)(1) of the section remains unpaid, if the creditor receives (within the time allowed for payment in paragraph (g)(3) of this section) further written notice from the consumer that any portion of the billing error is still in dispute, unless the creditor also:
+
+(i) Promptly reports that the amount or account is in dispute;
+
+(ii) Mails or delivers to the consumer (at the same time the report is made) a written notice of the name and address of each person to whom the creditor makes a report; and
+
+(iii) Promptly reports any subsequent resolution of the reported delinquency to all persons to whom the creditor has made a report.
+
+(h) Reassertion of billing error. A creditor that has fully complied with the requirements of this section has no further responsibilities under this section (other than as provided in paragraph (g)(4) of this section) if a consumer reasserts substantially the same billing error.
+
+(i) Relation to Electronic Fund Transfer Act and Regulation E. A creditor shall comply with the requirements of Regulation E, 12 CFR 1005.11, and 1005.18(e) as applicable, governing error resolution rather than those of paragraphs (a), (b), (c), (e), (f), and (h) of this section if:
+
+(1) Except with respect to a prepaid account as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs under an agreement between the consumer and a financial institution to extend credit when the consumer's account is overdrawn or to maintain a specified minimum balance in the consumer's account; or
+
+(2) With regard to a covered separate credit feature and an asset feature of a prepaid account where both are accessible by a hybrid prepaid-credit card as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs when the hybrid prepaid-credit card accesses both funds in the asset feature of the prepaid account and a credit extension from the credit feature with respect to a particular transaction.
+
+## § 1026.14 Determination of annual percentage rate.
+
+(a) General rule. The annual percentage rate is a measure of the cost of credit, expressed as a yearly rate. An annual percentage rate shall be considered accurate if it is not more than 1/8th of 1 percentage point above or below the annual percentage rate determined in accordance with this section. An error in disclosure of the annual percentage rate or finance charge shall not, in itself, be considered a violation of this part if:
+
+(1) The error resulted from a corresponding error in a calculation tool used in good faith by the creditor; and
+
+(2) Upon discovery of the error, the creditor promptly discontinues use of that calculation tool for disclosure purposes, and notifies the Bureau in writing of the error in the calculation tool.
+
+(b) Annual percentage rate—in general. Where one or more periodic rates may be used to compute the finance charge, the annual percentage rate(s) to be disclosed for purposes of §§ 1026.60, 1026.40, 1026.6, 1026.7(a)(4) or (b)(4), 1026.9, 1026.15, 1026.16, 1026.26, 1026.55, and 1026.56 shall be computed by multiplying each periodic rate by the number of periods in a year.
+
+(c) Optional effective annual percentage rate for periodic statements for creditors offering open-end credit plans secured by a consumer's dwelling. A creditor offering an open-end plan subject to the requirements of § 1026.40 need not disclose an effective annual percentage rate. Such a creditor may, at its option, disclose an effective annual percentage rate(s) pursuant to § 1026.7(a)(7) and compute the effective annual percentage rate as follows:
+
+(1) Solely periodic rates imposed. If the finance charge is determined solely by applying one or more periodic rates, at the creditor's option, either:
+
+(i) By multiplying each periodic rate by the number of periods in a year; or
+
+(ii) By dividing the total finance charge for the billing cycle by the sum of the balances to which the periodic rates were applied and multiplying the quotient (expressed as a percentage) by the number of billing cycles in a year.
+
+(2) Minimum or fixed charge, but not transaction charge, imposed. If the finance charge imposed during the billing cycle is or includes a minimum, fixed, or other charge not due to the application of a periodic rate, other than a charge with respect to any specific transaction during the billing cycle, by dividing the total finance charge for the billing cycle by the amount of the balance(s) to which it is applicable and multiplying the quotient (expressed as a percentage) by the number of billing cycles in a year. If there is no balance to which the finance charge is applicable, an annual percentage rate cannot be determined under this section. Where the finance charge imposed during the billing cycle is or includes a loan fee, points, or similar charge that relates to opening, renewing, or continuing an account, the amount of such charge shall not be included in the calculation of the annual percentage rate.
+
+(3) Transaction charge imposed. If the finance charge imposed during the billing cycle is or includes a charge relating to a specific transaction during the billing cycle (even if the total finance charge also includes any other minimum, fixed, or other charge not due to the application of a periodic rate), by dividing the total finance charge imposed during the billing cycle by the total of all balances and other amounts on which a finance charge was imposed during the billing cycle without duplication, and multiplying the quotient (expressed as a percentage) by the number of billing cycles in a year, except that the annual percentage rate shall not be less than the largest rate determined by multiplying each periodic rate imposed during the billing cycle by the number of periods in a year. Where the finance charge imposed during the billing cycle is or includes a loan fee, points, or similar charge that relates to the opening, renewing, or continuing an account, the amount of such charge shall not be included in the calculation of the annual percentage rate. See appendix F to this part regarding determination of the denominator of the fraction under this paragraph.
+
+(4) If the finance charge imposed during the billing cycle is or includes a minimum, fixed, or other charge not due to the application of a periodic rate and the total finance charge imposed during the billing cycle does not exceed 50 cents for a monthly or longer billing cycle, or the pro rata part of 50 cents for a billing cycle shorter than monthly, at the creditor's option, by multiplying each applicable periodic rate by the number of periods in a year, notwithstanding the provisions of paragraphs (c)(2) and (c)(3) of this section.
+
+(d) Calculations where daily periodic rate applied. If the provisions of paragraph (c)(1)(ii) or (c)(2) of this section apply and all or a portion of the finance charge is determined by the application of one or more daily periodic rates, the annual percentage rate may be determined either:
+
+(1) By dividing the total finance charge by the average of the daily balances and multiplying the quotient by the number of billing cycles in a year; or
+
+(2) By dividing the total finance charge by the sum of the daily balances and multiplying the quotient by 365.
+
+## § 1026.15 Right of rescission.
+
+(a) Consumer's right to rescind. (1)(i) Except as provided in paragraph (a)(1)(ii) of this section, in a credit plan in which a security interest is or will be retained or acquired in a consumer's principal dwelling, each consumer whose ownership interest is or will be subject to the security interest shall have the right to rescind: each credit extension made under the plan; the plan when the plan is opened; a security interest when added or increased to secure an existing plan; and the increase when a credit limit on the plan is increased.
+
+(ii) As provided in section 125(e) of the Act, the consumer does not have the right to rescind each credit extension made under the plan if such extension is made in accordance with a previously established credit limit for the plan.
+
+(2) To exercise the right to rescind, the consumer shall notify the creditor of the rescission by mail, telegram, or other means of written communication. Notice is considered given when mailed, or when filed for telegraphic transmission, or, if sent by other means, when delivered to the creditor's designated place of business.
+
+(3) The consumer may exercise the right to rescind until midnight of the third business day following the occurrence described in paragraph (a)(1) of this section that gave rise to the right of rescission, delivery of the notice required by paragraph (b) of this section, or delivery of all material disclosures, whichever occurs last. If the required notice and material disclosures are not delivered, the right to rescind shall expire 3 years after the occurrence giving rise to the right of rescission, or upon transfer of all of the consumer's interest in the property, or upon sale of the property, whichever occurs first. In the case of certain administrative proceedings, the rescission period shall be extended in accordance with section 125(f) of the Act. The term material disclosures means the information that must be provided to satisfy the requirements in § 1026.6 with regard to the method of determining the finance charge and the balance upon which a finance charge will be imposed, the annual percentage rate, the amount or method of determining the amount of any membership or participation fee that may be imposed as part of the plan, and the payment information described in § 1026.40(d)(5)(i) and (ii) that is required under § 1026.6(e)(2).
+
+(4) When more than one consumer has the right to rescind, the exercise of the right by one consumer shall be effective as to all consumers.
+
+(b) Notice of right to rescind. In any transaction or occurrence subject to rescission, a creditor shall deliver two copies of the notice of the right to rescind to each consumer entitled to rescind (one copy to each if the notice is delivered in electronic form in accordance with the consumer consent and other applicable provisions of the E-Sign Act). The notice shall identify the transaction or occurrence and clearly and conspicuously disclose the following:
+
+(1) The retention or acquisition of a security interest in the consumer's principal dwelling.
+
+(2) The consumer's right to rescind, as described in paragraph (a)(1) of this section.
+
+(3) How to exercise the right to rescind, with a form for that purpose, designating the address of the creditor's place of business.
+
+(4) The effects of rescission, as described in paragraph (d) of this section.
+
+(5) The date the rescission period expires.
+
+(c) Delay of creditor's performance. Unless a consumer waives the right to rescind under paragraph (e) of this section, no money shall be disbursed other than in escrow, no services shall be performed, and no materials delivered until after the rescission period has expired and the creditor is reasonably satisfied that the consumer has not rescinded. A creditor does not violate this section if a third party with no knowledge of the event activating the rescission right does not delay in providing materials or services, as long as the debt incurred for those materials or services is not secured by the property subject to rescission.
+
+(d) Effects of rescission. (1) When a consumer rescinds a transaction, the security interest giving rise to the right of rescission becomes void, and the consumer shall not be liable for any amount, including any finance charge.
+
+(2) Within 20 calendar days after receipt of a notice of rescission, the creditor shall return any money or property that has been given to anyone in connection with the transaction and shall take any action necessary to reflect the termination of the security interest.
+
+(3) If the creditor has delivered any money or property, the consumer may retain possession until the creditor has met its obligation under paragraph (d)(2) of this section. When the creditor has complied with that paragraph, the consumer shall tender the money or property to the creditor or, where the latter would be impracticable or inequitable, tender its reasonable value. At the consumer's option, tender of property may be made at the location of the property or at the consumer's residence. Tender of money must be made at the creditor's designated place of business. If the creditor does not take possession of the money or property within 20 calendar days after the consumer's tender, the consumer may keep it without further obligation.
+
+(4) The procedures outlined in paragraphs (d)(2) and (3) of this section may be modified by court order.
+
+(e) Consumer's waiver of right to rescind. The consumer may modify or waive the right to rescind if the consumer determines that the extension of credit is needed to meet a bona fide personal financial emergency. To modify or waive the right, the consumer shall give the creditor a dated written statement that describes the emergency, specifically modifies or waives the right to rescind, and bears the signature of all the consumers entitled to rescind. Printed forms for this purpose are prohibited.
+
+(f) Exempt transactions. The right to rescind does not apply to the following:
+
+(1) A residential mortgage transaction.
+
+(2) A credit plan in which a state agency is a creditor.
+
+## § 1026.16 Advertising.
+
+(a) Actually available terms. If an advertisement for credit states specific credit terms, it shall state only those terms that actually are or will be arranged or offered by the creditor.
+
+(b) Advertisement of terms that require additional disclosures. (1) Any term required to be disclosed under § 1026.6(b)(3) set forth affirmatively or negatively in an advertisement for an open-end (not home-secured) credit plan triggers additional disclosures under this section. Any term required to be disclosed under § 1026.6(a)(1) or (a)(2) set forth affirmatively or negatively in an advertisement for a home-equity plan subject to the requirements of § 1026.40 triggers additional disclosures under this section. If any of the terms that trigger additional disclosures under this paragraph is set forth in an advertisement, the advertisement shall also clearly and conspicuously set forth the following:
+
+(i) Any minimum, fixed, transaction, activity or similar charge that is a finance charge under § 1026.4 that could be imposed.
+
+(ii) Any periodic rate that may be applied expressed as an annual percentage rate as determined under § 1026.14(b). If the plan provides for a variable periodic rate, that fact shall be disclosed.
+
+(iii) Any membership or participation fee that could be imposed.
+
+(2) If an advertisement for credit to finance the purchase of goods or services specified in the advertisement states a periodic payment amount, the advertisement shall also state the total of payments and the time period to repay the obligation, assuming that the consumer pays only the periodic payment amount advertised. The disclosure of the total of payments and the time period to repay the obligation must be equally prominent to the statement of the periodic payment amount.
+
+(c) Catalogs or other multiple-page advertisements; electronic advertisements. (1) If a catalog or other multiple-page advertisement, or an electronic advertisement (such as an advertisement appearing on an Internet Web site), gives information in a table or schedule in sufficient detail to permit determination of the disclosures required by paragraph (b) of this section, it shall be considered a single advertisement if:
+
+(i) The table or schedule is clearly and conspicuously set forth; and
+
+(ii) Any statement of terms set forth in § 1026.6 appearing anywhere else in the catalog or advertisement clearly refers to the page or location where the table or schedule begins.
+
+(2) A catalog or other multiple-page advertisement or an electronic advertisement (such as an advertisement appearing on an Internet Web site) complies with this paragraph if the table or schedule of terms includes all appropriate disclosures for a representative scale of amounts up to the level of the more commonly sold higher-priced property or services offered.
+
+(d) Additional requirements for home-equity plans—(1) Advertisement of terms that require additional disclosures. If any of the terms required to be disclosed under § 1026.6(a)(1) or (a)(2) or the payment terms of the plan are set forth, affirmatively or negatively, in an advertisement for a home-equity plan subject to the requirements of § 1026.40, the advertisement also shall clearly and conspicuously set forth the following:
+
+(i) Any loan fee that is a percentage of the credit limit under the plan and an estimate of any other fees imposed for opening the plan, stated as a single dollar amount or a reasonable range.
+
+(ii) Any periodic rate used to compute the finance charge, expressed as an annual percentage rate as determined under § 1026.14(b).
+
+(iii) The maximum annual percentage rate that may be imposed in a variable-rate plan.
+
+(2) Discounted and premium rates. If an advertisement states an initial annual percentage rate that is not based on the index and margin used to make later rate adjustments in a variable-rate plan, the advertisement also shall state with equal prominence and in close proximity to the initial rate:
+
+(i) The period of time such initial rate will be in effect; and
+
+(ii) A reasonably current annual percentage rate that would have been in effect using the index and margin.
+
+(3) Balloon payment. If an advertisement contains a statement of any minimum periodic payment and a balloon payment may result if only the minimum periodic payments are made, even if such a payment is uncertain or unlikely, the advertisement also shall state with equal prominence and in close proximity to the minimum periodic payment statement that a balloon payment may result, if applicable. A balloon payment results if paying the minimum periodic payments does not fully amortize the outstanding balance by a specified date or time, and the consumer is required to repay the entire outstanding balance at such time. If a balloon payment will occur when the consumer makes only the minimum payments required under the plan, an advertisement for such a program which contains any statement of any minimum periodic payment shall also state with equal prominence and in close proximity to the minimum periodic payment statement:
+
+(i) That a balloon payment will result; and
+
+(ii) The amount and timing of the balloon payment that will result if the consumer makes only the minimum payments for the maximum period of time that the consumer is permitted to make such payments.
+
+(4) Tax implications. An advertisement that states that any interest expense incurred under the home-equity plan is or may be tax deductible may not be misleading in this regard. If an advertisement distributed in paper form or through the Internet (rather than by radio or television) is for a home-equity plan secured by the consumer's principal dwelling, and the advertisement states that the advertised extension of credit may exceed the fair market value of the dwelling, the advertisement shall clearly and conspicuously state that:
+
+(i) The interest on the portion of the credit extension that is greater than the fair market value of the dwelling is not tax deductible for Federal income tax purposes; and
+
+(ii) The consumer should consult a tax adviser for further information regarding the deductibility of interest and charges.
+
+(5) Misleading terms. An advertisement may not refer to a home-equity plan as “free money” or contain a similarly misleading term.
+
+(6) Promotional rates and payments. (i) Definitions. The following definitions apply for purposes of paragraph (d)(6) of this section:
+
+(A) Promotional rate. The term “promotional rate” means, in a variable-rate plan, any annual percentage rate that is not based on the index and margin that will be used to make rate adjustments under the plan, if that rate is less than a reasonably current annual percentage rate that would be in effect under the index and margin that will be used to make rate adjustments under the plan.
+
+(B) Promotional payment. The term “promotional payment” means:
+
+(1) For a variable-rate plan, any minimum payment applicable for a promotional period that:
+
+(i) Is not derived by applying the index and margin to the outstanding balance when such index and margin will be used to determine other minimum payments under the plan; and
+
+(ii) Is less than other minimum payments under the plan derived by applying a reasonably current index and margin that will be used to determine the amount of such payments, given an assumed balance.
+
+(2) For a plan other than a variable-rate plan, any minimum payment applicable for a promotional period if that payment is less than other payments required under the plan given an assumed balance.
+
+(C) Promotional period. A “promotional period” means a period of time, less than the full term of the loan, that the promotional rate or promotional payment may be applicable.
+
+(ii) Stating the promotional period and post-promotional rate or payments. If any annual percentage rate that may be applied to a plan is a promotional rate, or if any payment applicable to a plan is a promotional payment, the following must be disclosed in any advertisement, other than television or radio advertisements, in a clear and conspicuous manner with equal prominence and in close proximity to each listing of the promotional rate or payment:
+
+(A) The period of time during which the promotional rate or promotional payment will apply;
+
+(B) In the case of a promotional rate, any annual percentage rate that will apply under the plan. If such rate is variable, the annual percentage rate must be disclosed in accordance with the accuracy standards in § 1026.40 or § 1026.16(b)(1)(ii) as applicable; and
+
+(C) In the case of a promotional payment, the amounts and time periods of any payments that will apply under the plan. In variable-rate transactions, payments that will be determined based on application of an index and margin shall be disclosed based on a reasonably current index and margin.
+
+(iii) Envelope excluded. The requirements in paragraph (d)(6)(ii) of this section do not apply to an envelope in which an application or solicitation is mailed, or to a banner advertisement or pop-up advertisement linked to an application or solicitation provided electronically.
+
+(e) Alternative disclosures—television or radio advertisements. An advertisement made through television or radio stating any of the terms requiring additional disclosures under paragraphs (b)(1) or (d)(1) of this section may alternatively comply with paragraphs (b)(1) or (d)(1) of this section by stating the information required by paragraphs (b)(1)(ii) or (d)(1)(ii) of this section, as applicable, and listing a toll-free telephone number, or any telephone number that allows a consumer to reverse the phone charges when calling for information, along with a reference that such number may be used by consumers to obtain the additional cost information.
+
+(f) Misleading terms. An advertisement may not refer to an annual percentage rate as “fixed,” or use a similar term, unless the advertisement also specifies a time period that the rate will be fixed and the rate will not increase during that period, or if no such time period is provided, the rate will not increase while the plan is open.
+
+(g) Promotional rates and fees—(1) Scope. The requirements of this paragraph apply to any advertisement of an open-end (not home-secured) plan, including promotional materials accompanying applications or solicitations subject to § 1026.60(c) or accompanying applications or solicitations subject to § 1026.60(e).
+
+(2) Definitions. (i) Promotional rate means any annual percentage rate applicable to one or more balances or transactions on an open-end (not home-secured) plan for a specified period of time that is lower than the annual percentage rate that will be in effect at the end of that period on such balances or transactions.
+
+(ii) Introductory rate means a promotional rate offered in connection with the opening of an account.
+
+(iii) Promotional period means the maximum time period for which a promotional rate or promotional fee may be applicable.
+
+(iv) Promotional fee means a fee required to be disclosed under § 1026.6(b)(1) and (2) applicable to an open-end (not home-secured) plan, or to one or more balances or transactions on an open-end (not home-secured) plan, for a specified period of time that is lower than the fee that will be in effect at the end of that period for such plan or types of balances or transactions.
+
+(v) Introductory fee means a promotional fee offered in connection with the opening of an account.
+
+(3) Stating the term “introductory”. If any annual percentage rate or fee that may be applied to the account is an introductory rate or introductory fee, the term introductory or intro must be in immediate proximity to each listing of the introductory rate or introductory fee in a written or electronic advertisement.
+
+(4) Stating the promotional period and post-promotional rate or fee. If any annual percentage rate that may be applied to the account is a promotional rate under paragraph (g)(2)(i) of this section or any fee that may be applied to the account is a promotional fee under paragraph (g)(2)(iv) of this section, the information in paragraphs (g)(4)(i) and, as applicable, (g)(4)(ii) or (iii) of this section must be stated in a clear and conspicuous manner in the advertisement. If the rate or fee is stated in a written or electronic advertisement, the information in paragraphs (g)(4)(i) and, as applicable, (g)(4)(ii) or (iii) of this section must also be stated in a prominent location closely proximate to the first listing of the promotional rate or promotional fee.
+
+(i) When the promotional rate or promotional fee will end;
+
+(ii) The annual percentage rate that will apply after the end of the promotional period. If such rate is variable, the annual percentage rate must comply with the accuracy standards in § 1026.60(c)(2), § 1026.60(d)(3), § 1026.60(e)(4), or § 1026.16(b)(1)(ii), as applicable. If such rate cannot be determined at the time disclosures are given because the rate depends at least in part on a later determination of the consumer's creditworthiness, the advertisement must disclose the specific rates or the range of rates that might apply; and
+
+(iii) The fee that will apply after the end of the promotional period.
+
+(5) Envelope excluded. The requirements in paragraph (g)(4) of this section do not apply to an envelope or other enclosure in which an application or solicitation is mailed, or to a banner advertisement or pop-up advertisement, linked to an application or solicitation provided electronically.
+
+(h) Deferred interest or similar offers—(1) Scope. The requirements of this paragraph apply to any advertisement of an open-end credit plan not subject to § 1026.40, including promotional materials accompanying applications or solicitations subject to § 1026.60(c) or accompanying applications or solicitations subject to § 1026.60(e).
+
+(2) Definitions. “Deferred interest” means finance charges, accrued on balances or transactions, that a consumer is not obligated to pay or that will be waived or refunded to a consumer if those balances or transactions are paid in full by a specified date. The maximum period from the date the consumer becomes obligated for the balance or transaction until the specified date by which the consumer must pay the balance or transaction in full in order to avoid finance charges, or receive a waiver or refund of finance charges, is the “deferred interest period.” “Deferred interest” does not include any finance charges the consumer avoids paying in connection with any recurring grace period.
+
+(3) Stating the deferred interest period. If a deferred interest offer is advertised, the deferred interest period must be stated in a clear and conspicuous manner in the advertisement. If the phrase “no interest” or similar term regarding the possible avoidance of interest obligations under the deferred interest program is stated, the term “if paid in full” must also be stated in a clear and conspicuous manner preceding the disclosure of the deferred interest period in the advertisement. If the deferred interest offer is included in a written or electronic advertisement, the deferred interest period and, if applicable, the term “if paid in full” must also be stated in immediate proximity to each statement of “no interest,” “no payments,” “deferred interest,” “same as cash,” or similar term regarding interest or payments during the deferred interest period.
+
+(4) Stating the terms of the deferred interest or similar offer. If any deferred interest offer is advertised, the information in paragraphs (h)(4)(i) and (h)(4)(ii) of this section must be stated in the advertisement, in language similar to Sample G-24 in appendix G to this part. If the deferred interest offer is included in a written or electronic advertisement, the information in paragraphs (h)(4)(i) and (h)(4)(ii) of this section must also be stated in a prominent location closely proximate to the first statement of “no interest,” “no payments,” “deferred interest,” “same as cash,” or similar term regarding interest or payments during the deferred interest period.
+
+(i) A statement that interest will be charged from the date the consumer becomes obligated for the balance or transaction subject to the deferred interest offer if the balance or transaction is not paid in full within the deferred interest period; and
+
+(ii) A statement, if applicable, that interest will be charged from the date the consumer incurs the balance or transaction subject to the deferred interest offer if the account is in default before the end of the deferred interest period.
+
+(5) Envelope excluded. The requirements in paragraph (h)(4) of this section do not apply to an envelope or other enclosure in which an application or solicitation is mailed, or to a banner advertisement or pop-up advertisement linked to an application or solicitation provided electronically.

@@ -1,0 +1,3 @@
+# Tools and lists use LF. The documents in data/ are exact copies: never change their line endings.
+* text=auto eol=lf
+data/** -text

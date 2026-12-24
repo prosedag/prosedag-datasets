@@ -1,0 +1,908 @@
+<!--- Hugo front matter used to generate the website version of this page:
+linkTitle: Prometheus and OpenMetrics
+aliases:
+  - /docs/reference/specification/compatibility/openmetrics
+  - /docs/specs/otel/compatibility/openmetrics
+--->
+
+# Prometheus and OpenMetrics Compatibility
+
+**Status**: [Mixed](../document-status.md)
+
+<details>
+<summary>Table of Contents</summary>
+
+<!-- START doctoc -->
+
+- [Differences between Prometheus formats](#differences-between-prometheus-formats)
+- [Prometheus Metric points to OTLP](#prometheus-metric-points-to-otlp)
+  * [Metric Metadata](#metric-metadata)
+  * [Timestamps](#timestamps)
+  * [Counters](#counters)
+  * [Gauges](#gauges)
+  * [Info](#info)
+  * [StateSet](#stateset)
+  * [Unknown-typed](#unknown-typed)
+  * [Histograms](#histograms)
+  * [Native Histograms](#native-histograms)
+  * [Summaries](#summaries)
+  * [Dropped Types](#dropped-types)
+  * [Exemplars](#exemplars)
+  * [Instrumentation Scope](#instrumentation-scope)
+  * [Metric Labels](#metric-labels)
+  * [Resource Attributes](#resource-attributes)
+    + [Scraping metrics (pull)](#scraping-metrics-pull)
+    + [Remote Write metrics (push)](#remote-write-metrics-push)
+- [OTLP Metric points to Prometheus](#otlp-metric-points-to-prometheus)
+  * [Metric Metadata](#metric-metadata-1)
+  * [Instrumentation Scope](#instrumentation-scope-1)
+  * [Gauges](#gauges-1)
+  * [Sums](#sums)
+  * [Histograms](#histograms-1)
+    + [Histograms as Prometheus Histograms](#histograms-as-prometheus-histograms)
+    + [Histograms as Prometheus NHCB](#histograms-as-prometheus-nhcb)
+  * [Exponential Histograms](#exponential-histograms)
+  * [Summaries](#summaries-1)
+  * [Metric Attributes](#metric-attributes)
+  * [Exemplar Conversion](#exemplar-conversion)
+  * [Resource Attributes](#resource-attributes-1)
+
+<!-- END doctoc -->
+
+</details>
+
+## Differences between Prometheus formats
+
+This document covers OpenTelemetry compatibility with various Prometheus-related formats, including:
+
+Formats used for Scraping metrics (pull):
+
+* [Prometheus text exposition format](https://github.com/prometheus/docs/blob/main/docs/instrumenting/exposition_formats.md)
+* [Prometheus protobuf format](https://github.com/prometheus/client_model/blob/01ca24cafc7877ed5ce091083068cde086b7c3dc/io/prometheus/client/metrics.proto)
+* [OpenMetrics text format](https://github.com/prometheus/OpenMetrics/blob/1386544931307dff279688f332890c31b6c5de36/specification/OpenMetrics.md#text-format)
+* (Not yet supported by Prometheus) [OpenMetrics protobuf format](https://github.com/prometheus/OpenMetrics/blob/1386544931307dff279688f332890c31b6c5de36/specification/OpenMetrics.md#protobuf-format)
+
+Formats used for Pushing metrics:
+
+* [Prometheus Remote Write format](https://github.com/prometheus/prometheus/blob/main/prompb/remote.proto)
+
+The document below uses "Prometheus" to refer to the union of all of these
+formats, even though support for particular features may be missing from the
+specific format. To avoid duplicating the specification for each format, this
+document will include requirements which may not be feasible to implement in
+all Prometheus formats. The following features are not consistently supported
+at the time of writing:
+
+* Exemplars are not currently supported in the Prometheus text exposition format.
+  * Exemplars MUST be dropped if they are not supported.
+* Info and StateSet-typed metrics are not currently supported by the Prometheus text exposition format or Prometheus protobuf format.
+  * If the specification below requires producing a Prometheus Info-typed metric, a Prometheus Gauge with an additional `_info` name suffix MUST be produced if Info-typed metrics are not supported.
+  * If the specification below requires producing a Prometheus StateSet-typed metric, a Prometheus Gauge MUST be produced instead if StateSet-typed metrics are not supported.
+* Exponential (Native) Histograms are not currently supported in the Prometheus text exposition format or the OpenMetrics text or proto formats.
+  * Exponential (Native) Histograms SHOULD be dropped if they are not supported, or MAY be converted to fixed-bucket histograms.
+
+## Prometheus Metric points to OTLP
+
+**Status**: [Development](../document-status.md)
+
+### Metric Metadata
+
+**Status**: [Stable](../document-status.md)
+
+The [Prometheus Metric Name](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information)
+MUST be added as the Name of the OTLP metric. The name SHOULD NOT be altered.
+
+[Prometheus UNIT metadata](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#metricfamily),
+if present, MUST be converted to the unit of the OTLP metric. The unit MUST
+be translated from words to the UCUM abbreviation if it is in the following set
+of commonly-used units:
+
+| Prometheus Unit | UCUM Abbreviation |
+| :--- | :--- |
+| `days` | `d` |
+| `hours` | `h` |
+| `minutes` | `min` |
+| `seconds` | `s` |
+| `milliseconds` | `ms` |
+| `microseconds` | `us` |
+| `nanoseconds` | `ns` |
+| `bytes` | `By` |
+| `kibibytes` | `KiBy` |
+| `mebibytes` | `MiBy` |
+| `gibibytes` | `GiBy` |
+| `tebibytes` | `TiBy` |
+| `kilobytes` | `kBy` |
+| `megabytes` | `MBy` |
+| `gigabytes` | `GBy` |
+| `terabytes` | `TBy` |
+| `meters` | `m` |
+| `volts` | `V` |
+| `amperes` | `A` |
+| `joules` | `J` |
+| `watts` | `W` |
+| `grams` | `g` |
+| `celsius` | `Cel` |
+| `hertz` | `Hz` |
+| `percent` | `%` |
+
+[Prometheus HELP metadata](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information),
+if present, MUST be added as the description of the OTLP metric.
+
+[Prometheus TYPE metadata](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information),
+if present, MUST be used to determine the OTLP data type, and dictates
+type-specific conversion rules listed below. Metric families without type
+metadata follow rules for [unknown-typed](#unknown-typed) metrics below.
+The TYPE metadata MUST also be added to the OTLP [metric.metadata][metricMetadata]
+under the `prometheus.type` key (e.g. `prometheus.type="unknown"`).
+
+### Timestamps
+
+**Status**: [Stable](../document-status.md)
+
+If present, the Prometheus Metric Sample's Start timestamp (also referred to as the Created timestamp) MUST be converted to the Start timestamp of the OTLP data point. If no start timestamp is present, the start time of the OTLP data point SHOULD be left unset.
+
+If present, the Prometheus Metric Sample's Timestamp MUST be converted to the Timestamp of the OTLP data point. For metrics scraped from a Prometheus endpoint without an explicit timestamp, the timestamp of the OTLP data point MUST be set to the time of the scrape.
+
+### Counters
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Counter](https://prometheus.io/docs/instrumenting/exposition_formats/#basic-info) MUST be converted to an OTLP Sum with `is_monotonic` equal to `true`.
+
+Exemplars on the Prometheus Counter Sample MUST be converted to OpenTelemetry
+Exemplars on the OpenTelemetry Sum data point following the rules in
+[Exemplars](#exemplars).
+
+### Gauges
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Gauge](https://prometheus.io/docs/instrumenting/exposition_formats/#basic-info) MUST be converted to an OTLP Gauge.
+
+### Info
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Info](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#info) metric MUST be converted to an OTLP Non-Monotonic Sum unless it is the `target` info metric, which is used to populate [resource attributes](#resource-attributes). A Prometheus Info metric can be thought of as a special-case of the Prometheus Gauge metric which has a value of 1, and whose labels generally stays constant over the life of the process. It is converted to a OTLP Non-Monotonic Sum, rather than an OTLP Gauge, because the value of 1 is intended to be viewed as a count, which should be summed together when aggregating away labels.
+
+### StateSet
+
+**Status**: [Development](../document-status.md)
+
+A [Prometheus StateSet](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#stateset) metric MUST be converted to an OTLP Non-Monotonic Sum. A Prometheus StateSet metric can be thought of as a special-case of the Prometheus Gauge which has a 0 or 1 value, and has one metric point for every possible state. It is converted to an OTLP Non-Monotonic Sum, rather than an OTLP Gauge, because the value of 1 is intended to be viewed as a count, which should be summed together when aggregating away labels.
+
+### Unknown-typed
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Unknown](https://prometheus.io/docs/instrumenting/exposition_formats/#basic-info) MUST be converted to an OTLP Gauge.
+
+### Histograms
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Histogram](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#histogram) MUST be converted to an [OTLP Histogram](https://opentelemetry.io/docs/specs/otel/metrics/data-model/#histogram).
+
+Prometheus bucket boundaries become OTLP explicit bounds, except the +Inf boundary which is dropped. The sample values associated with the Prometheus bucket boundaries become OTLP bucket counts, including the value associated with the +Inf boundary. The Prometheus Histogram Count becomes the OTLP Histogram Count and Prometheus Histogram Sum becomes OTLP Histogram Sum.
+
+In the text format, Prometheus histograms buckets, count and sum are sent as separate samples and they MUST be merged together when forming an OTLP Histogram. Samples with a `_bucket` suffix will have an `le` label denoting the bucket boundary, whose value is the total count of observations less than the bucket boundary. The count of the OpenTelemetry bucket is computed as the difference between the bucket and the next-lowest bucket, if it exists. Lines with `_count` and `_sum` suffixes are used to determine the histogram's count and sum.
+
+* If `_count` is not present, the metric MUST be dropped.
+* If `_sum` is not present, the histogram's sum MUST be unset.
+
+Exemplars on the Prometheus Histogram Sample MUST be converted to OpenTelemetry
+Exemplars on the OpenTelemetry Histogram data point following the rules in
+[Exemplars](#exemplars).
+
+### Native Histograms
+
+**Status**: [Stable](../document-status.md)
+
+A [Prometheus Native Histogram](https://prometheus.io/docs/specs/native_histograms/)
+with standard (exponential) schema (i.e. schemas -4 to 8) and which are
+of the integer and counter [flavor](https://prometheus.io/docs/specs/native_histograms/#flavors)
+MUST be converted to an OTLP Exponential Histogram as follows:
+
+- If the Native Histogram `ResetHint` (or `CounterResetHint`) indicates gauge
+  type, the native histogram is dropped. Otherwise this field is ignored.
+- `Schema` is converted to the Exponential Histogram `Scale`.
+- The `NoRecordedValue` flag is set to `true` if the `Sum` is equal to the
+  [Stale NaN value](https://github.com/prometheus/prometheus/blob/main/model/value/value.go).
+  Otherwise,
+  - `Count` is made equal to the sum of all valid bucket counts by adding up
+    - the `ZeroCount`,
+    - the bucket counts from the sparse bucket layout described below, except
+      for overflow buckets.
+  - `Sum` is converted to the Exponential Histogram `Sum`. Note that the `Sum`
+    may be `NaN` in case the Native Histogram observed the value `NaN` or both
+    `-Inf` and `+Inf`. The `Sum` may also be `-Inf` or `+Inf`.
+- `Timestamp` is converted to the Exponential Histogram `TimeUnixNano` after
+  converting milliseconds to nanoseconds.
+- `ZeroCount` is converted directly to the Exponential Histogram `ZeroCount`.
+- `ZeroThreshold`, is converted to the Exponential Histogram `ZeroThreshold`.
+- The [sparse bucket layout](https://prometheus.io/docs/specs/native_histograms/#buckets)
+  represented by `PositiveSpans` and `PositiveDeltas` is converted to the
+  Exponential Histogram dense layout represented by `Positive` bucket counts and
+  `Offset`.
+
+  - The `PositiveDeltas` are delta encoded bucket counts, where the first value
+    is an absolute bucket count and each subsequent value is a delta to the
+    previous value.
+  - The Exponential Histogram `Positive` `Offset` is set to the first
+    `PositiveSpan`'s `Offset` minus 1 (`PositiveSpans[0].Offset-1`) if there
+    are spans, otherwise left at 0. The minus one is because Prometheus Native
+    histogram buckets are indexed by their upper boundary while Exponential
+    Histograms are indexed by their lower boundary.
+  - The `PositiveSpans` encode the index into the `Positive` bucket counts for
+    each value in the `PositiveDeltas`. The index starts from 0 for the first
+    span, for subsequent spans the span's `Offset` is added to the previous
+    index. The span's `Length` indicates the number of continuous indexes to
+    use.
+  - The Native Histogram may contain overflow buckets. If converted to
+    an Exponential Histogram bucket, the overflow bucket would map to values
+    outside the IEEE float range. Overflow buckets MUST be dropped and not
+    counted in the overall `Count`.
+
+- The `NegativeSpans` and `NegativeDeltas` are converted the same way as the
+  positive buckets.
+- `Min` and `Max` are not set.
+- `StartTimeUnixNano` is set to the `Start Timestamp` timestamp, if available.
+- `AggregationTemporality` is set to `cumulative`.
+
+A Native histogram with custom buckets (NHCB) schema (i.e. schema -53) and which
+are of the integer and counter [flavor](https://prometheus.io/docs/specs/native_histograms/#flavors)
+MUST be converted to an OTLP Histogram as follows:
+
+- If the Native Histogram `ResetHint` (or `CounterResetHint`) indicates gauge
+  type, the native histogram is dropped. Otherwise this field is ignored.
+- The `NoRecordedValue` flag is set to `true` if the `Sum` is equal to the
+  [Stale NaN value](https://github.com/prometheus/prometheus/blob/main/model/value/value.go).
+  Otherwise,
+  - `Count` is converted to Histogram `Count`. Note that the `Count`
+    is equal to the sum of all bucket counts.
+  - `Sum` is converted to the Histogram `Sum`. Note that the `Sum`
+    may be `NaN` in case the Native Histogram observed the value `NaN` or both
+    `-Inf` and `+Inf`. The `Sum` may also be `-Inf` or `+Inf`.
+- `Timestamp` is converted to the Histogram `TimeUnixNano` after
+  converting milliseconds to nanoseconds.
+- `Min` and `Max` are not set.
+- [`CustomValues`](https://prometheus.io/docs/specs/native_histograms/#custom-values)
+  is converted to bucket boundaries. The `+Inf` bucket is implicit, therefore
+  `N` `CustomValues` represent `N+1` Histogram bucket counts.
+- The [sparse bucket layout](https://prometheus.io/docs/specs/native_histograms/#buckets)
+  represented by `PositiveSpans` and `PositiveDeltas` is converted to
+  Histogram bucket counts.
+
+  - The `PositiveDeltas` are delta encoded bucket counts, where the first value
+    is an absolute bucket count and each subsequent value is a delta to the
+    previous value.
+  - The `PositiveSpans` encode the index into the bucket counts for each value
+    in the `PositiveDeltas`. The index starts from the `Offset` in the first
+    span and for subsequent spans the span's `Offset` is added to the previous
+    index. The span's `Length` indicates the number of continuous indexes to
+    use.
+
+- `StartTimeUnixNano` is set to the `Start Timestamp`, if available.
+- `AggregationTemporality` is set to `cumulative`.
+
+Native histograms of the float or gauge flavors MUST be dropped.
+
+Native Histograms with `Schema` outside of the range [-4, 8] and not equal to
+-53 MUST be dropped.
+
+Exemplars on the Prometheus Native Histogram Sample MUST be converted to
+OpenTelemetry Exemplars on the OpenTelemetry Exponential Histogram data point
+following the rules in [Exemplars](#exemplars).
+
+### Summaries
+
+**Status**: [Stable](../document-status.md)
+
+[Prometheus Summary](https://prometheus.io/docs/instrumenting/exposition_formats/#basic-info) MUST be converted to an [OTLP Summary](https://opentelemetry.io/docs/specs/otel/metrics/data-model/#summary-legacy).
+
+Prometheus Summary Quantiles become OTLP Summary Quantiles. Prometheus Summary Count becomes OTLP Summary Count and Prometheus Summary Sum becomes OTLP Summary Sum.
+
+In the text format, samples without suffixes have the `quantile` label to identify the quantile points of the Prometheus Summary. Extra samples with the same metric name but with the suffixes `_count` and `_sum` are used to identify the Prometheus Summary Count and Sum respectively.
+
+In text formats where Prometheus Summaries are represented by multiple samples, samples with same [metric family](https://github.com/prometheus/OpenMetrics/blob/main/specification/OpenMetrics.md#metricfamily) name MUST be merged together into a single OTLP Summary.
+
+* If `_count` is not present, the metric MUST be dropped.
+* If `_sum` is not present, the summary's sum MUST be [set to zero.](https://github.com/open-telemetry/opentelemetry-proto/blob/d8729d40f629dba12694b44c4c32c1eab109b00a/opentelemetry/proto/metrics/v1/metrics.proto#L601)
+
+### Dropped Types
+
+**Status**: [Stable](../document-status.md)
+
+The following Prometheus types MUST be dropped:
+
+* [Prometheus GaugeHistogram](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#gaugehistogram)
+* [Prometheus Native GaugeHistogram](https://prometheus.io/docs/specs/native_histograms/#gauge-histograms-vs-counter-histograms)
+
+### Exemplars
+
+**Status**: [Stable](../document-status.md)
+
+[Prometheus Exemplars](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#exemplars)
+MUST be converted to OpenTelemetry Exemplars as follows:
+
+* If present, the timestamp MUST be used as the OpenTelemetry exemplar's
+  timestamp.
+* If present, and if the values are valid Trace and Span IDs, the `trace_id` and
+  `span_id` labels MUST be converted to the OpenTelemetry Exemplar's Trace ID and
+  Span ID, respectively.
+* All labels other than `trace_id` and `span_id` MUST be added to the OpenTelemetry
+  exemplar as filtered attributes.
+
+### Instrumentation Scope
+
+**Status**: [Stable](../document-status.md)
+
+Labels with `otel_scope_` prefix MUST be dropped from all metric points
+and used as the Instrumentation Scope name (`otel_scope_name`),
+version (`otel_scope_version`), schema URL (`otel_scope_schema_url`),
+attributes (`otel_scope_[attribute]`).
+
+```
+# TYPE http_server_duration counter
+http_server_duration{otel_scope_name="go.opentelemetry.io.contrib.instrumentation.net.http.otelhttp",otel_scope_schema_url="https://opentelemetry.io/schemas/1.31.0",otel_scope_version="v0.24.0",otel_scope_library_mascot="gopher"...} 1
+```
+
+becomes:
+
+```yaml
+# within a resource_metrics
+scope_metrics:
+  scope:
+    name: go.opentelemetry.io.contrib.instrumentation.net.http.otelhttp
+    version: v0.24.0
+    attributes:
+      library_mascot: gopher
+  schema_url: https://opentelemetry.io/schemas/1.31.0 
+  metrics:
+  - name: http_server_duration
+    data:
+      sum:
+        data_points:
+        - value: 1
+```
+
+Metrics which do not have any label with `otel_scope_` prefix
+MUST be assigned an instrumentation scope identifying the entity performing
+the translation from Prometheus to OpenTelemetry (e.g. the collector's
+Prometheus receiver).
+
+### Metric Labels
+
+**Status**: [Development](../document-status.md)
+
+Labels of metrics MUST be copied to data point attributes, except for the
+following labels, which MUST NOT be copied:
+
+- `__name__`,
+- `job` and `instance`,
+- labels with empty values,
+- the `le` label of classic Prometheus histogram buckets,
+- the `quantile` label of Prometheus summaries,
+- labels with the `otel_scope_` prefix, which are handled according to the
+  [Instrumentation Scope](#instrumentation-scope) rules.
+
+Labels of the `target` info metric are implicitly excluded, as `target` info
+metric samples are not turned into data points.
+
+### Resource Attributes
+
+**Status**: [Development](../document-status.md)
+
+In Prometheus metrics, the `job` and `instance` labels are used as join keys
+between metrics and the `target` info metric. Therefore a new resource MUST be
+created for each `job` and `instance` pair encountered in the metrics labels,
+except for the `target` info metric which defines correlated resource labels.
+
+The `service.name` and `service.instance.id` resource
+attributes are needed to ensure Prometheus exporters can disambiguate metrics
+using [`job` and `instance` labels](https://prometheus.io/docs/concepts/jobs_instances/)
+as [described below](#resource-attributes-1), therefore this specification
+aims to ensure that `service.name` and `service.instance.id` are defined
+whenever `job` and `instance` are available.
+
+In addition to the attributes described below, the
+[`target`](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#supporting-target-metadata-in-both-push-based-and-pull-based-systems)
+ info metric is used to supply additional resource attributes. If present,
+the `target` info metric MUST be dropped from the batch of metrics, and all labels
+except `job`, `instance` and `__name__` from the `target` info metric MUST be
+converted to resource attributes attached to all other metrics which share the
+same `job` and `instance` as the `target` info metric and are part of the same
+scrape, or of the same request when receiving metrics over Remote Write. Such
+resource attributes MAY be added to metrics from future requests that share the
+same `job` and `instance` as the `target` info metric.
+
+Labels from the `target` info metric take precedence over all derived resource
+attributes below.
+
+By default, label keys and values of the `target` info metric MUST NOT be
+altered (such as replacing `_` with `.` characters in keys).
+
+#### Scraping metrics (pull)
+
+**Status**: [Development](../document-status.md)
+
+When scraping a Prometheus endpoint, resource attributes MUST be added to the
+scraped metrics to distinguish them from metrics from other Prometheus
+endpoints.
+
+The `job` and `instance` labels are attached by Prometheus to each scraped
+metric as described in [Jobs and instances](https://prometheus.io/docs/concepts/jobs_instances/).
+If the `job` or `instance` label of a metric is missing or empty, for example
+due to `metric_relabel_configs`, the missing label MUST be set to the corresponding label of
+the scrape target, after
+[relabeling](https://prometheus.io/docs/prometheus/latest/configuration/configuration/#relabel_config).
+If either label is still missing or empty, the scrape MUST fail.
+
+For each `job` and `instance` pair, if the `target` info metric with that `job`
+and `instance` has a `service.name` label, the `service.name` attribute of the
+resource created for that pair MUST be set to that label's value. Otherwise, it
+MUST be set to the value of the `job` label.
+
+For each `job` and `instance` pair, if the `target` info metric with that `job`
+and `instance` has a `service.instance.id` label, the `service.instance.id`
+attribute of the resource created for that pair MUST be set to that label's
+value. Otherwise, it MUST be set to the value of the `instance` label.
+
+The following attributes MAY be derived from the scrape target and added as
+resource attributes; these derived attributes MUST NOT be added as data point
+attributes (labels already present on a scraped metric are still copied per
+[Metric Labels](#metric-labels)):
+
+| OTLP Resource Attribute | Description |
+| ----------------------- | ----------- |
+| [`server.address`](https://github.com/open-telemetry/semantic-conventions/blob/main/docs/registry/server/README.md#server.address) | The `<host>` portion of the `__address__` label of the scrape target after relabeling, as a string, unless it is localhost, a loopback address, or an unspecified address |
+| [`server.port`](https://github.com/open-telemetry/semantic-conventions/blob/main/docs/registry/server/README.md#server.port) | The `<port>` portion of the `__address__` label of the scrape target after relabeling, as an integer, if present and a valid port number (1-65535) |
+
+Further attributes (such as from K8s service discovery metadata labels) MAY be
+added to the resource attributes.
+
+#### Remote Write metrics (push)
+
+**Status**: [Development](../document-status.md)
+
+When receiving metrics over Prometheus Remote Write, a missing `job` or
+`instance` label MUST be treated as the empty string. Metrics MUST be grouped
+into one resource per distinct `job` and `instance` pair, including pairs
+where one or both values are the empty string.
+
+A `target` info metric can arrive in a different request than the metrics it
+describes. Receivers MAY therefore also apply the resource attributes from a
+`target` info metric received in an earlier request to metrics with the same
+`job` and `instance` in later requests, for example by caching them. Resource
+attributes from a `target` info metric in the current request MUST take
+precedence over attributes from an earlier request.
+For each `job` and `instance` pair, if the `target` info metric with that `job`
+and `instance` has a `service.name` label, the `service.name` attribute of the
+resource created for that pair MUST be set to that label's value. Otherwise, if
+`job` is not the empty string, it MUST be set to the value of the `job` label.
+
+For each `job` and `instance` pair, if the `target` info metric with that `job`
+and `instance` has a `service.instance.id` label, the `service.instance.id`
+attribute of the resource created for that pair MUST be set to that label's
+value. Otherwise, if `instance` is not the empty string, it MUST be set to the
+value of the `instance` label.
+
+## OTLP Metric points to Prometheus
+
+### Metric Metadata
+
+**Status**: [Stable](../document-status.md)
+
+Prometheus Pull exporters for OpenTelemetry metric data MUST NOT allow duplicate
+UNIT, HELP, or TYPE comments for the same metric name to be returned in a single
+scrape of the Prometheus endpoint. Exporters MUST drop entire metrics to prevent
+conflicting TYPE comments, but SHOULD NOT drop metric points as a result of
+conflicting UNIT or HELP comments. Instead, all but one of the conflicting UNIT
+and HELP comments (but not metric points) SHOULD be dropped. If dropping a
+comment or metric points, the exporter SHOULD warn the user through error
+logging. Note that SDKs are required to [warn the user over duplicate instrument
+registration, indicative of the same problem](https://opentelemetry.io/docs/specs/otel/metrics/sdk/#duplicate-instrument-registration).
+
+The Name of an OTLP metric MUST be added as the
+[Prometheus Metric Name](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information).
+Prometheus naming conventions encourage metric names to match the regular
+expression: `[a-zA-Z_:]([a-zA-Z0-9_:])*`. Discouraged characters in the metric
+name SHOULD be replaced with the `_` character by default, aiming for
+compatibility with Prometheus conventions. Multiple consecutive `_` characters
+SHOULD be replaced with a single `_` character.
+
+The Unit of an OTLP metric point MUST be converted from the UCUM unit to the
+equivalent unit word in Prometheus if it is included in the
+table in [Metric Metadata above](#metric-metadata).
+
+Portions of the Unit within brackets (e.g. {packet}) MUST be dropped.
+
+Units defined as rates over time (e.g. "m/s") MUST be converted to words (e.g.
+"meters_per_second").
+
+The resulting unit SHOULD be added to the metric as
+[UNIT metadata](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#metricfamily).
+A suffix to the metric name SHOULD be added unless the metric name already ends with the
+unit (before type-specific suffixes). The
+unit suffix comes before any type-specific suffixes.
+
+The description of an OTLP metrics point MUST be added as
+[HELP metadata](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information).
+
+The data point type of an OTLP metric MUST be added as
+[TYPE metadata](https://prometheus.io/docs/instrumenting/exposition_formats/#comments-help-text-and-type-information).
+It also dictates type-specific conversion rules listed below.
+
+### Instrumentation Scope
+
+**Status**: [Stable](../document-status.md)
+
+Prometheus exporters MUST by default add
+the scope name as the `otel_scope_name` label,
+the scope version as the `otel_scope_version` label,
+the scope schema URL as the `otel_scope_schema_url` label,
+the scope attributes as labels with `otel_scope_` prefix and following the rules
+described in the [`Metric Attributes`](#metric-attributes) section below,
+on all metric points, based on the scope the original data point was nested in.
+Scope attributes that, after adding the `otel_scope_` prefix and applying the
+label-name conversion described in [`Metric Attributes`](#metric-attributes),
+would conflict with `otel_scope_name`, `otel_scope_version`, or
+`otel_scope_schema_url` MUST be dropped.
+
+### Gauges
+
+**Status**: [Stable](../document-status.md)
+
+An [OpenTelemetry Gauge](../metrics/data-model.md#gauge) MUST be converted following 
+a hint present in [metric.metadata][metricMetadata]:
+- If the `prometheus.type` key is absent, or its value is equal to `gauge`, the datapoint MUST be transformed to a Prometheus Gauge.
+- If the `prometheus.type` key has value equal to `unkown`, the datapoint MUST be transformed to a Prometheus Unknown.
+- If the `prometheus.type` key has value equal to `info`, the datapoint SHOULD be transformed to a Prometheus Info.
+- If the `prometheus.type` key has value equal to `stateset`, the datapoint SHOULD be transformed to a Prometheus Stateset.
+
+Exemplars on OpenTelemetry Gauges SHOULD be dropped.
+
+### Sums
+
+**Status**: [Stable](../document-status.md)
+
+An [OpenTelemetry Sum](../metrics/data-model.md#sums) MUST be converted following the rules below:
+
+- If the aggregation temporality is cumulative and the sum is monotonic, it MUST be converted to a Prometheus Counter.
+- If the aggregation temporality is cumulative and the sum is non-monotonic, it should follow the same rules as described for [OpenTelemetry Gauge](#gauges-1)
+- If the aggregation temporality is delta and the sum is monotonic, it MAY be converted to a cumulative temporality and become a Prometheus Counter. The following behaviors are expected:
+  - The new data point type must be the same as the accumulated data point type.
+  - The new data point's start time must match the time of the accumulated data point. If not, see [detecting alignment issues](../metrics/data-model.md#sums-detecting-alignment-issues).
+
+If the metric name for monotonic Sum metric points does not end in a suffix of `_total` a suffix of `_total` SHOULD be added by default, otherwise the name MUST remain unchanged.
+
+Monotonic Sum metric points with `StartTimeUnixNano` SHOULD transform `StartTimeUnixNano` into Prometheus `StartTime`, following the appropriate format used by each Prometheus protocol. 
+
+If Sum is converted to a Prometheus Counter, then `Exemplars` MUST be converted
+as described in the [Exemplar Conversion](#exemplar-conversion) section.
+Otherwise, `Exemplars` SHOULD be dropped. If the Prometheus protocol only
+supports a single exemplar on the Counter sample, the latest exemplar SHOULD be
+converted. This matches the behavior of Prometheus client libraries, which is to keep the
+latest exemplar for counter instruments.
+
+### Histograms
+
+**Status**: [Stable](../document-status.md), except where otherwise specified.
+
+An [OpenTelemetry Histogram](../metrics/data-model.md#histogram) with a cumulative aggregation temporality MUST be converted to a Prometheus Histogram by default.
+
+[Development](../document-status.md): Users may opt-in to converting an OpenTelemetry Histogram to a [Prometheus Native Histogram with Custom Buckets](#histograms-as-prometheus-nhcb) (NHCB) instead when allowed by the Prometheus Protocol.
+
+OpenTelemetry Histograms with Delta aggregation temporality MAY be aggregated into a Cumulative aggregation temporality and follow the logic below, or MUST be dropped.
+
+#### Histograms as Prometheus Histograms
+
+**Status**: [Stable](../document-status.md)
+
+When converting to a Prometheus Histogram, an OpenTelemetry Histogram MUST
+be converted following the rules below:
+
+- `Count` is converted to the Histogram `Count`.
+- `Sum`, if set, is converted to the Histogram `Sum`. The sum is positive and monotonic
+  when all observations in the histogram are positive or zero. When the `Sum` is
+  not set and the output protocol requires the existence of `Sum`, then the data
+  point MUST be dropped, otherwise the `Sum` MUST be omitted.
+- The bucket boundaries in `ExplicitBounds` plus the implicit `+Inf` boundary
+  and the `BucketCounts` are converted to Histogram `Buckets` in ascending order
+  of the `ExplicitBounds` value. For each bucket the explicit bound is
+  converted to the upper bound and the sum of all bucket counts up to
+  and including the current bucket is converted to the cumulative count.
+  When the output protocol represents bucket boundaries as `le` label values,
+  the `le` label value for positive infinity MUST be `+Inf`, and other `le`
+  label values SHOULD be formatted according to the
+  [OpenMetrics Canonical Numbers](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#considerations-canonical-numbers)
+  rules (for example, `1.0` instead of `1` and `1e-05` instead of `0.00001`)
+  so series identity stays consistent across Prometheus scrape and push
+  protocols.
+- If set, `StartTimeUnixNano` SHOULD be transformed into Prometheus `StartTime`,
+  following the appropriate format used by each Prometheus protocol.
+- `Min` and `Max` are not used.
+- `Exemplars` are converted as described in the
+  [Exemplar Conversion](#exemplar-conversion) section. If the Prometheus
+  protocol only supports a single exemplar per-bucket, the latest
+  exemplar that falls into each bucket SHOULD be converted.
+
+#### Histograms as Prometheus NHCB
+
+**Status**: [Development](../document-status.md)
+
+NHCB output is currently only supported by the [Prometheus Remote-Write 2.0
+or later](https://prometheus.io/docs/specs/prw/remote_write_spec_2_0/) protocol.
+
+When converting to a Prometheus NHCB, only a single NHCB metric MUST be created:
+
+- The [flavor](https://prometheus.io/docs/specs/native_histograms/#flavors)
+  of the NHCB MUST be integer counter.
+- The `ResetHint` in the NHCB MUST be set to `UNKNOWN`. OpenTelemetry does not
+  carry an explicit reset flag, so `UNKNOWN` lets Prometheus auto-detect resets
+  from the values and avoids any semantic divergence with OpenTelemetry's reset
+  model.
+- The `Schema` in the NHCB MUST be set to -53.
+- `TimeUnixNano` is converted to the Prometheus `Timestamp` after
+  converting nanoseconds to milliseconds.
+- If set, `StartTimeUnixNano` SHOULD be transformed into Prometheus `StartTime`,
+  following the appropriate format used by each Prometheus protocol.
+- The bucket boundaries in `ExplicitBounds` are written into the NHCB
+  `CustomValues` in ascending order. The implicit `+Inf` upper bound MUST NOT be
+  written into `CustomValues`; it is represented by the overflow bucket at index
+  `len(CustomValues)`.
+- All fields of the NHCB that are not explicitly referenced here MUST be set to
+  their zero value, such as zero threshold, zero count, negative spans, negative
+  deltas, etc.
+- `Min` and `Max` are not used.
+- `Exemplars` are converted into the Native Histogram's flat `Exemplars` list,
+  as described in the [Exemplar Conversion](#exemplar-conversion) section.
+- If the `NoRecordedValue` flag is set to `true`, the NHCB MUST be marked as
+  [stale](https://prometheus.io/docs/specs/native_histograms/#staleness-markers):
+  - The Native Histogram `Sum` MUST be set to the Stale NaN value.
+  - The Native Histogram `Count` MUST be set to zero. `PositiveSpans` and
+    `PositiveDeltas` MUST be left empty.
+- If the `NoRecordedValue` flag is set to `false`:
+  - `Count` is converted to Native Histogram `Count`.
+  - `Sum`, if set, is converted to the Native Histogram `Sum`; otherwise, the
+    metric point MUST be dropped.
+  - The dense `BucketCounts` are converted into the
+    [sparse bucket layout](https://prometheus.io/docs/specs/native_histograms/#buckets)
+    in `PositiveSpans` and `PositiveDeltas` (even for buckets with negative
+    boundaries).
+    - Non-zero bucket counts MUST be converted into `PositiveDeltas`. Zero-count
+      buckets MAY also be included in `PositiveDeltas` to extend an enclosing
+      span (rather than creating a gap between spans) and reduce the number of
+      `PositiveSpans`.
+    - Bucket counts that need to be converted are converted into
+      `PositiveDeltas`, which is delta encoded. The first converted value is
+      written as is, the rest as delta to the previous converted value. Unlike
+      the conversion to
+      [Prometheus Histograms](#histograms-as-prometheus-histograms), no
+      cumulative summation across buckets is required — OpenTelemetry and
+      Native Histogram bucket counts are already per-bucket.
+    - The `PositiveSpans` encode the index into the `CustomValues` for each
+      value in the `PositiveDeltas`. The first span's `Offset` is the index of
+      the upper bound of the first converted bucket (zero-based into
+      `CustomValues`). For subsequent spans, `Offset` is the number of buckets
+      that were not converted between the end of the previous span and the start
+      of this one. `Length` is the number of consecutive converted buckets in
+      the span.
+    - For example: if the bucket boundaries are `-2, -1, 0, 1, 2, +Inf` and
+      bucket counts are `10, 0, 0, 20, 5, 2`, then the `CustomValues` will be
+      `-2, -1, 0, 1, 2`. If only the non-zero bucket counts `10, 20, 5, 2` are
+      converted, then the `PositiveSpans` will be
+      `{Offset: 0, Length: 1}, {Offset: 2, Length: 3}` and `PositiveDeltas`
+      will be `10, 10, -15, -3`.
+
+### Exponential Histograms
+
+**Status**: [Stable](../document-status.md)
+
+An [OpenTelemetry Exponential Histogram](../metrics/data-model.md#exponentialhistogram)
+with a cumulative aggregation temporality MUST be converted to a Prometheus
+Native Histogram with standard (exponential) schema as follows:
+
+- The [flavor](https://prometheus.io/docs/specs/native_histograms/#flavors)
+  of the Native Histogram MUST be of the integer and counter flavor.
+- The `ResetHint` (or `CounterResetHint`) in the Native Histogram MUST be set
+  to `UNKNOWN`. OpenTelemetry does not carry an explicit reset flag, so
+  `UNKNOWN` lets Prometheus auto-detect resets from the values and avoids any
+  semantic divergence with OpenTelemetry's reset model.
+- `Scale` is converted to the Native Histogram `Schema`. Valid values for
+  `Schema` are in the range [-4, 8]. If `Scale` is > 8 then Exponential
+  Histogram data points SHOULD be downscaled to a scale accepted by Prometheus.
+  If `Scale` is < -4, the data point MUST be dropped. Any data point unable to
+  be rescaled to an acceptable range MUST be dropped.
+- `TimeUnixNano` is converted to the Native Histogram `Timestamp` after
+  converting nanoseconds to milliseconds.
+- If set, `StartTimeUnixNano` SHOULD be transformed into Prometheus `StartTime`,
+  following the appropriate format used by each Prometheus protocol.
+- `ZeroThreshold`, if set, is converted to the Native Histogram `ZeroThreshold`.
+  Otherwise, it is set to zero.
+- All fields of the Native Histogram that are not explicitly referenced here
+  MUST be set to their zero value, such as custom values.
+- `Min` and `Max` are not used.
+- `Exemplars` are converted into the Native Histogram's flat `Exemplars` list,
+  as described in the [Exemplar Conversion](#exemplar-conversion) section.
+- If the `NoRecordedValue` flag is set to `true`, the Native Histogram MUST be
+  marked as
+  [stale](https://prometheus.io/docs/specs/native_histograms/#staleness-markers):
+  - The Native Histogram `Sum` MUST be set to the Stale NaN value.
+  - The Native Histogram `Count` MUST be set to zero. `ZeroCount`,
+    `PositiveSpans`, `PositiveDeltas`, `NegativeSpans`, and `NegativeDeltas`
+    MUST be left empty.
+- If the `NoRecordedValue` flag is set to `false`:
+  - `Count` is converted to the Native Histogram `Count`.
+  - `Sum`, if set, is converted to the Native Histogram `Sum`; otherwise, the
+    metric point MUST be dropped.
+  - `ZeroCount` is converted directly to the Native Histogram `ZeroCount`.
+  - The dense bucket layout represented by `Positive` bucket counts and
+    `Offset` is converted into the Native Histogram
+    [sparse bucket layout](https://prometheus.io/docs/specs/native_histograms/#buckets)
+    in `PositiveSpans` and `PositiveDeltas`. The same conversion is applied
+    separately to `Negative` bucket counts and `Offset`, producing
+    `NegativeSpans` and `NegativeDeltas`. Note that Prometheus Native
+    Histogram buckets are indexed by their upper boundary while Exponential
+    Histogram buckets are indexed by their lower boundary, so the Native
+    Histogram bucket index of the Exponential Histogram bucket at array
+    position `i` (zero-based) is `Offset + i + 1`.
+    - Non-zero bucket counts MUST be converted into `PositiveDeltas` (or
+      `NegativeDeltas`). Zero-count buckets MAY also be included to extend
+      an enclosing span (rather than creating a gap between spans) and
+      reduce the number of `PositiveSpans` (or `NegativeSpans`).
+    - Bucket counts that need to be converted are converted into
+      `PositiveDeltas` (or `NegativeDeltas`), which is delta encoded. The
+      first converted value is written as is, the rest as delta to the
+      previous converted value. No cumulative summation across buckets is
+      required — OpenTelemetry and Native Histogram bucket counts are
+      already per-bucket.
+    - `PositiveSpans` (or `NegativeSpans`) encode where the converted
+      buckets sit in the Native Histogram bucket index. The first span's
+      `Offset` is the Native Histogram bucket index of the first converted
+      bucket. For subsequent spans, `Offset` is the number of buckets that
+      were not converted between the end of the previous span and the
+      start of this one. `Length` is the number of consecutive converted
+      buckets in the span.
+    - For example: if `Positive.Offset` is `3` and `Positive.BucketCounts`
+      is `10, 0, 0, 20, 5, 2`, those buckets sit at Native Histogram bucket
+      indexes `4, 5, 6, 7, 8, 9`. If only the non-zero bucket counts
+      `10, 20, 5, 2` are converted, then `PositiveSpans` will be
+      `{Offset: 4, Length: 1}, {Offset: 2, Length: 3}` and `PositiveDeltas`
+      will be `10, 10, -15, -3`.
+
+[OpenTelemetry Exponential Histograms](../metrics/data-model.md#exponentialhistogram)
+with a delta aggregation temporality MAY be aggregated into a cumulative
+aggregation temporality and follow the logic above, or MUST be dropped.
+
+### Summaries
+
+**Status**: [Stable](../document-status.md)
+
+An [OpenTelemetry Summary](../metrics/data-model.md#summary-legacy) MUST be
+converted to a Prometheus Summary as follows:
+
+- Attributes are converted as described in the
+  [`Metric Attributes`](#metric-attributes) section.
+- The count is converted to the Summary's count.
+- The sum is converted to the Summary's sum.
+- Quantiles are converted to the Summary's quantiles. When the output
+  protocol represents quantiles as `quantile` label values, the `quantile`
+  label value MUST be the stringified floating point value of each quantile
+  (between 0.0 and 1.0), starting from lowest to highest, and all being
+  non-negative. In this case, the `quantile` label value SHOULD be formatted
+  according to the
+  [OpenMetrics Canonical Numbers](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#considerations-canonical-numbers)
+  rules (for example, `0.0` and `1.0` instead of `0` and `1`) so series
+  identity stays consistent across Prometheus scrape and push protocols.
+  The value of each quantile is the computed value of the quantile point.
+- When using a push protocol, such as Prometheus Remote Write,
+  `time_unix_nano` is converted to the Summary's timestamp. Explicit timestamps
+  SHOULD NOT be used for pull protocols, such as the Prometheus text exposition
+  format, where Prometheus assigns the scrape timestamp.
+- The `start_time_unix_nano` is converted to the Summary's start timestamp, if
+  supported.
+
+Exemplars on OpenTelemetry Summaries SHOULD be dropped.
+
+### Metric Attributes
+
+**Status**: [Stable](../document-status.md)
+
+OpenTelemetry Metric Attributes MUST be converted to
+[Prometheus labels](https://prometheus.io/docs/concepts/data_model/#metric-names-and-labels).
+String Attribute values are converted directly to Metric Attributes, and
+non-string Attribute values MUST be converted to string attributes following
+the [attribute specification](../common/README.md#anyvalue-representation-for-non-otlp-protocols). Prometheus
+naming conventions encourage metric names to match the following regular expression:
+`[a-zA-Z_]([a-zA-Z0-9_])*`. Discouraged characters SHOULD be replaced with the
+`_` character. Multiple consecutive `_` characters SHOULD be replaced with a
+single `_` character. This conversion, or other labels (e.g. `otel_scope_name`)
+added by this specification, may cause different OpenTelemetry keys to map to
+the same Prometheus key. In such cases, the values MUST be concatenated together,
+separated by `;`, and ordered by the lexicographical order of the original keys.
+
+### Exemplar Conversion
+
+**Status**: [Stable](../document-status.md)
+
+When an exemplar is converted per the metric-type-specific sections above,
+the [OpenTelemetry Exemplar](../metrics/data-model.md#exemplars) MUST be converted
+to a Prometheus exemplar if the Prometheus (push or pull) protocol being used
+supports them, as follows:
+
+* If present, the OpenTelemetry Exemplar's Trace ID and Span ID MUST be added as
+  Exemplar labels using the `trace_id` and `span_id` keys, respectively. These
+  labels MUST take precedence over labels from `filtered_attributes` in cases
+  where there is a key collision.
+* Timestamps MUST be added as timestamps on the Prometheus exemplar.
+* `filtered_attributes` MUST be added as labels on the Prometheus exemplar,
+  unless they would exceed the Prometheus protocol's exemplar limits. For
+  example, OpenMetrics 1.0 imposes a
+  [128 character limit](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#exemplars).
+
+### Resource Attributes
+
+**Status**: [Development](../document-status.md)
+
+In single-target Prometheus exporters (such as OpenTelemetry SDK Prometheus
+exporters), an OpenTelemetry Resource SHOULD be converted to
+a [`target` info metric](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#supporting-target-metadata-in-both-push-based-and-pull-based-systems)
+if the resource is not [empty](../resource/sdk.md#the-empty-resource).
+The Resource attributes MAY be copied to labels of exported metric families
+if required by the exporter configuration, or MUST be dropped. The `target`
+info metric MUST be an info-typed
+metric whose labels MUST include the resource attributes, and MUST NOT include
+any other labels.
+
+In aggregated exporters and OTLP-to-Prometheus converters (such as the
+Collector's Prometheus exporters or Prometheus OTLP ingestion endpoints), it is
+possible for metrics from multiple targets to be sent together, so targets must
+be disambiguated from one another. However, the Prometheus exposition format
+and [remote-write](https://github.com/Prometheus/Prometheus/blob/main/prompb/remote.proto)
+formats do not include a notion of resource, and expect metric labels to
+distinguish scraped targets. By convention, [`job` and `instance`](https://prometheus.io/docs/concepts/jobs_instances/)
+labels distinguish targets and are expected to be present on metrics exposed on
+a Prometheus pull exporter (a ["federated"](https://prometheus.io/docs/prometheus/latest/federation/)
+Prometheus endpoint), pushed via Prometheus remote-write, or ingested via OTLP.
+In OpenTelemetry semantic conventions, the `service.name`, `service.namespace`,
+and `service.instance.id` triplet is
+[required to be unique](https://github.com/open-telemetry/semantic-conventions/blob/main/docs/resource/README.md#service),
+which makes them good candidates to use to construct `job` and `instance`.
+
+In these exporters and converters, resource attribute values are converted to
+strings as described below before constructing the `job` and `instance` labels:
+
+- If `service.name` and `service.namespace` are present and non-empty, they MUST
+  be combined as `<service.namespace>/<service.name>` to form the `job` metric
+  label.
+- If `service.name` is present and non-empty, and `service.namespace` is absent
+  or empty, `<service.name>` MUST be used to form the `job` metric label.
+- If `service.name` is absent or empty, the `job` metric label is empty and
+  SHOULD be omitted (or set to an empty value if required by the output format).
+- If `service.instance.id` is present and non-empty, it MUST be used as the
+  `instance` metric label; otherwise, the `instance` label is empty and SHOULD
+  be omitted (or set to an empty value if required by the output format).
+
+The resulting non-empty `job` and `instance` labels MUST be added to all
+Prometheus metrics associated with the resource, including the `target` info
+metric, if present.
+
+In these exporters and converters, all resource attributes SHOULD be converted
+to a
+[target](https://github.com/prometheus/OpenMetrics/blob/v1.0.0/specification/OpenMetrics.md#supporting-target-metadata-in-both-push-based-and-pull-based-systems)
+info metric, or MUST be dropped. The `target` metric is an info-typed metric
+whose labels MUST include the resource attributes, and MUST NOT include any
+other labels except `job` and `instance`. Within a single Prometheus scrape or
+OTLP batch, there MUST be at most one `target` info metric exported for each
+unique combination of `job` and `instance`: if multiple resources map to the
+same `job` and `instance`, converters MUST keep the `target` info metric for the
+resource with the most recent metric timestamp (or the last-seen resource if
+timestamps are equal). Stateless push converters are only expected to enforce
+this per batch.
+
+If info-typed metric families are not yet supported by the language Prometheus client library, a gauge-typed metric family named `target_info` with a constant value of 1 MUST be used instead.
+
+To convert OTLP resource attributes to Prometheus labels, string Attribute values are converted directly to labels, and non-string Attribute values MUST be converted to string attributes following the [attribute specification](../common/README.md#anyvalue-representation-for-non-otlp-protocols).
+
+[metricMetadata]: https://github.com/open-telemetry/opentelemetry-proto/blob/c451441d7b73f702d1647574c730daf7786f188c/opentelemetry/proto/metrics/v1/metrics.proto#L199

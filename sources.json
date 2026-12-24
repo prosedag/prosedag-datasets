@@ -1,0 +1,445 @@
+[
+  {
+    "id": "laravel-docs",
+    "title": "Manual of the Laravel web framework, version 13",
+    "licence": "MIT",
+    "repos": [
+      {
+        "repo": "laravel/docs",
+        "commit": "e53aa7b71f4c66be6412ee2f7c64c09819a607b6",
+        "include": [
+          "*.md"
+        ],
+        "licence_files": [
+          "license.md"
+        ],
+        "exclude": [
+          "license.md",
+          "readme.md",
+          "README.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winget-cli",
+    "title": "User documentation and feature specs of the Windows package manager",
+    "licence": "MIT",
+    "repos": [
+      {
+        "repo": "microsoft/winget-cli",
+        "commit": "3cd30920bb9b603bf350f92ec8578a9be9d68543",
+        "include": [
+          "doc/*.md"
+        ],
+        "licence_files": [
+          "LICENSE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rust-rfcs-async",
+    "title": "Nine Rust RFCs on async, pinning and futures",
+    "licence": "MIT or Apache-2.0",
+    "repos": [
+      {
+        "repo": "rust-lang/rfcs",
+        "commit": "8d5464536b47165c6ddc2d51e5667a482b5c164a",
+        "include": [
+          "text/2349-*.md",
+          "text/2394-*.md",
+          "text/2592-*.md",
+          "text/2996-*.md",
+          "text/3185-*.md",
+          "text/3425-*.md",
+          "text/3467-*.md",
+          "text/3509-*.md",
+          "text/3668-*.md"
+        ],
+        "licence_files": [
+          "LICENSE-MIT",
+          "LICENSE-APACHE",
+          "README.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "opentelemetry-spec",
+    "title": "OpenTelemetry specification",
+    "licence": "Apache-2.0",
+    "repos": [
+      {
+        "repo": "open-telemetry/opentelemetry-specification",
+        "commit": "0600e6cfbf0b01174c853d478395bc1a099547fa",
+        "include": [
+          "specification/*.md"
+        ],
+        "licence_files": [
+          "LICENSE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kubernetes-keps-auth",
+    "title": "Twelve Kubernetes enhancement proposals on accounts, nodes and credentials",
+    "licence": "Apache-2.0",
+    "repos": [
+      {
+        "repo": "kubernetes/enhancements",
+        "commit": "f14d7a29aef265cbe175e3fc7108366015163004",
+        "include": [
+          "keps/sig-auth/1205-bound-service-account-tokens/README.md",
+          "keps/sig-auth/1314-node-restriction-pods/README.md",
+          "keps/sig-auth/279-limit-node-access/README.md",
+          "keps/sig-auth/2799-reduction-of-secret-based-service-account-token/README.md",
+          "keps/sig-auth/3221-structured-authorization-configuration/README.md",
+          "keps/sig-auth/3331-structured-authentication-configuration/README.md",
+          "keps/sig-auth/4193-bound-service-account-token-improvements/README.md",
+          "keps/sig-auth/4412-projected-service-account-tokens-for-kubelet-image-credential-providers/README.md",
+          "keps/sig-node/127-user-namespaces/README.md",
+          "keps/sig-node/2133-kubelet-credential-providers/README.md",
+          "keps/sig-node/2535-ensure-secret-pulled-images/README.md",
+          "keps/sig-node/585-runtime-class/README.md"
+        ],
+        "licence_files": [
+          "LICENSE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ethereum-consensus",
+    "title": "Ethereum consensus specifications (Markdown with Python code)",
+    "licence": "CC0-1.0",
+    "repos": [
+      {
+        "repo": "ethereum/consensus-specs",
+        "commit": "f6c5571616b2e22b1975a7da6757a026f909c49b",
+        "include": [
+          "specs/*.md"
+        ],
+        "licence_files": [
+          "LICENSE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "common-paper",
+    "title": "Eleven standard contracts of Common Paper",
+    "licence": "CC BY 4.0",
+    "repos": [
+      {
+        "repo": "CommonPaper/Mutual-NDA",
+        "commit": "0669ba422880cb20e6ff370a771c00137ffb08e0",
+        "include": [
+          "Mutual-NDA.md",
+          "Mutual-NDA-coverpage.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/CSA",
+        "commit": "3efceb01e3c8bfb7b302a5f34975aa2b084026a3",
+        "include": [
+          "CSA.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/SLA",
+        "commit": "5b0e6336f058a66c4976d70ecabf1f5fb9ef3af4",
+        "include": [
+          "sla.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/DPA",
+        "commit": "8cf2c3fb2455cd5e205f1c5dfc3e9f5bd7b057de",
+        "include": [
+          "DPA.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/Design-Partner-Agreement",
+        "commit": "ea1129ec3599f33e90c32f0f03ee6d016d46ec55",
+        "include": [
+          "design-partner-agreement.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/PSA",
+        "commit": "3fb650a72d229f6d6e6d64abebae5e83c6699535",
+        "include": [
+          "psa.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/Partnership-Agreement",
+        "commit": "3640c2e4e259ed88e992fe80217376ef7b42c911",
+        "include": [
+          "Partnership-Agreement.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/BAA",
+        "commit": "5f1fd992df1d0c78bf69997e1881e4107fa75695",
+        "include": [
+          "BAA.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/Software-License-Agreement",
+        "commit": "8ea7de38148a8a0c235b7aaf31487028c2e519ca",
+        "include": [
+          "Software-License-Agreement.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/Pilot-Agreement",
+        "commit": "5e7cdd4678cd9d6b3178872cce4a01d632f41f14",
+        "include": [
+          "Pilot-Agreement.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      },
+      {
+        "repo": "CommonPaper/AI-Addendum",
+        "commit": "6d9b044df73a2477c177e5989fca7f8d27df9387",
+        "include": [
+          "AI-Addendum.md"
+        ],
+        "licence_files": [
+          "README.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hipaa-fda",
+    "title": "Health privacy and security (45 CFR 160, 164); FDA electronic records, consent and review boards (21 CFR 11, 50, 56)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 45,
+        "part": "160"
+      },
+      {
+        "title": 45,
+        "part": "164"
+      },
+      {
+        "title": 21,
+        "part": "11"
+      },
+      {
+        "title": 21,
+        "part": "50"
+      },
+      {
+        "title": 21,
+        "part": "56"
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "faa-airworthiness",
+    "title": "Aircraft certification, maintenance and repair stations (14 CFR 21, 39, 43, 45, 91 E, 121 L, 145)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 14,
+        "part": "21"
+      },
+      {
+        "title": 14,
+        "part": "39"
+      },
+      {
+        "title": 14,
+        "part": "43"
+      },
+      {
+        "title": 14,
+        "part": "45"
+      },
+      {
+        "title": 14,
+        "part": "145"
+      },
+      {
+        "title": 14,
+        "part": "91",
+        "subparts": [
+          "E"
+        ]
+      },
+      {
+        "title": 14,
+        "part": "121",
+        "subparts": [
+          "L"
+        ]
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "osha-general-industry",
+    "title": "Falls, protective equipment, process safety, air contaminants and benzene (29 CFR 1910)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 29,
+        "part": "1910",
+        "subparts": [
+          "D",
+          "I"
+        ],
+        "sections": [
+          "1910.119",
+          "1910.1000",
+          "1910.1028"
+        ]
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "sec-disclosure",
+    "title": "Financial statements and disclosure (17 CFR 210, 229, 232, 243, 244, 245)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 17,
+        "part": "210"
+      },
+      {
+        "title": 17,
+        "part": "229"
+      },
+      {
+        "title": 17,
+        "part": "232"
+      },
+      {
+        "title": 17,
+        "part": "243"
+      },
+      {
+        "title": 17,
+        "part": "244"
+      },
+      {
+        "title": 17,
+        "part": "245"
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "irs-deductions",
+    "title": "Business expenses, capital costs and timing (sections of 26 CFR 1)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 26,
+        "part": "1",
+        "sections": [
+          "1.162-1",
+          "1.162-3",
+          "1.162-4",
+          "1.162-11",
+          "1.263(a)-1",
+          "1.263(a)-2",
+          "1.263(a)-3",
+          "1.263(a)-6",
+          "1.267(a)-1",
+          "1.446-1",
+          "1.451-1",
+          "1.451-2",
+          "1.461-1",
+          "1.461-2",
+          "1.461-4",
+          "1.461-5",
+          "1.461-6"
+        ]
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "cfpb-regulation-z",
+    "title": "Truth in lending (12 CFR 1026)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 12,
+        "part": "1026"
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  },
+  {
+    "id": "fema-flood-insurance",
+    "title": "National Flood Insurance Program and its policy forms (44 CFR 59 to 62)",
+    "licence": "US public domain",
+    "date": "2026-12-22",
+    "parts": [
+      {
+        "title": 44,
+        "part": "59"
+      },
+      {
+        "title": 44,
+        "part": "60"
+      },
+      {
+        "title": 44,
+        "part": "61"
+      },
+      {
+        "title": 44,
+        "part": "62"
+      }
+    ],
+    "notice": "The text of these regulations is a work of the United States Government and is not subject to copyright in the United States (17 U.S.C. 105). Source: the Electronic Code of Federal Regulations, https://www.ecfr.gov/, which is not an official legal edition of the CFR.\n\nChanged here: converted from XML to Markdown and split into files. Italics, authority and source notes, amendment citations, editorial notes and links to pending amendments are left out. An image is replaced by the word [image]. Subparts that are only reserved are left out. This copy is for research; do not rely on it as law."
+  }
+]
